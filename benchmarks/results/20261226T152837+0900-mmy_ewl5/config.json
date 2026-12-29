@@ -1,0 +1,64 @@
+{
+  "experiment": "long context utilization",
+  "request_timeout_seconds": 300,
+  "concurrent_requests": 1,
+  "levels": [
+    512,
+    2048,
+    4096,
+    8192,
+    16384,
+    24576
+  ],
+  "records_by_target": {
+    "512": 24
+  },
+  "prompt_seed": 723,
+  "cache_contamination_threshold": 0.05,
+  "expected_model_digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+  "resource_guards": {
+    "minimum_unloaded_free_vram_mib": 8192,
+    "minimum_loaded_free_vram_mib": 1536,
+    "minimum_available_ram_mib": 4096
+  },
+  "telemetry_interval_seconds": 0.3,
+  "vram_stabilization": {
+    "interval_seconds": 0.5,
+    "timeout_seconds": 10,
+    "stable_samples": 3,
+    "tolerance_mib": 64,
+    "minimum_release_mib": 256
+  },
+  "request": {
+    "model": "qwen3.5:9b",
+    "stream": true,
+    "think": false,
+    "keep_alive": "5m",
+    "options": {
+      "num_ctx": 32768,
+      "num_predict": 128,
+      "temperature": 0,
+      "seed": 42
+    }
+  },
+  "order_seed": 42,
+  "minimum_context_headroom_tokens": 4096,
+  "prefill_baseline": {
+    "intercept_seconds": 0.07465285,
+    "seconds_per_input_token": 0.00032124029,
+    "configured_context": 4096,
+    "maximum_observed_input_tokens": 3271,
+    "source": "benchmarks/results/20261226T142021+0900-7dx19130/results.json"
+  },
+  "endpoint": "http://127.0.0.1:11434/api/generate",
+  "mode": "formal",
+  "selected_levels": [
+    512,
+    2048,
+    4096,
+    8192,
+    16384,
+    24576
+  ],
+  "allow_model_unload": true
+}

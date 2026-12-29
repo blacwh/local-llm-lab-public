@@ -1,0 +1,58 @@
+{
+  "experiment": "chapter03-quality-evaluation",
+  "models": [
+    {
+      "tag": "qwen3.5:9b",
+      "id_prefix": "56671c2ab938",
+      "quantization": "Q4_K_M"
+    },
+    {
+      "tag": "qwen3.5:9b-q8_0",
+      "id_prefix": "a8ee95bc3592",
+      "quantization": "Q8_0"
+    },
+    {
+      "tag": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+      "id_prefix": "6995872bfe4c",
+      "quantization": "Q4_K_M"
+    }
+  ],
+  "warmup_prompt": "Explain why a service health check should distinguish readiness from liveness. Give concrete failure examples and explain how to test each check.",
+  "prompts": [
+    "Review this Python function:\n\ndef unique_jobs(jobs, seen=set()):\n    result = []\n    for job in jobs:\n        if job[\"id\"] not in seen:\n            seen.add(job[\"id\"])\n            result.append(job)\n    return result\n\nThe intended behavior is to remove duplicate job IDs within each individual call while preserving order. Calls must be independent. Identify the bug, explain what can happen on consecutive calls, and provide a corrected implementation.",
+    "Implement a pure Python function named merge_intervals(intervals). The input is a list of valid inclusive integer intervals [start, end]. Merge overlapping intervals, including shared endpoints. Keep intervals that are merely adjacent separate. Sort the output by start. Do not mutate the input. Return a list of lists. Use no external libraries. Return Python code only, with no Markdown or surrounding text.",
+    "Extract information from this text:\n\n\"Ticket API-042 reports that the payments service returned HTTP 503 errors. Priority is high and the issue remains open. The assigned team is platform. No individual assignee has been specified.\"\n\nReturn a valid JSON object with exactly these fields: ticket_id (string), service (string), http_status (integer), priority (string), status (string), team (string), assignee (string or null). Return JSON only, with no Markdown or surrounding text."
+  ],
+  "request": {
+    "stream": true,
+    "think": false,
+    "keep_alive": "5m",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 2048,
+      "temperature": 0,
+      "seed": 42,
+      "top_k": 20,
+      "top_p": 0.95,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0
+    }
+  },
+  "request_timeout_seconds": 300,
+  "concurrent_requests": 1,
+  "resource_guards": {
+    "minimum_unloaded_free_vram_mib": 8192,
+    "minimum_loaded_free_vram_mib": 1536,
+    "minimum_available_ram_mib": 4096
+  },
+  "vram_stabilization": {
+    "interval_seconds": 0.5,
+    "timeout_seconds": 10,
+    "stable_samples": 3,
+    "tolerance_mib": 64,
+    "minimum_release_mib": 256
+  },
+  "allow_model_unload": true,
+  "warmup_num_predict": 64,
+  "endpoint": "http://127.0.0.1:11434/api/generate"
+}

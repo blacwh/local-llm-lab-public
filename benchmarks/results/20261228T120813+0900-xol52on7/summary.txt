@@ -1,0 +1,74 @@
+Chapter 03.3 model comparison
+Run status: completed
+
+qwen3.5:9b (completed)
+  input_tokens = 62 (n=3, missing=0)
+  cached_input_tokens = 0 (n=3, missing=0)
+  uncached_input_tokens = 62 (n=3, missing=0)
+  generated_tokens = 256 (n=3, missing=0)
+  cache_hit_ratio = 0.0 (n=3, missing=0)
+  ttfc_seconds = 0.13532780500008812 (n=3, missing=0)
+  end_to_end_seconds = 3.94348568300029 (n=3, missing=0)
+  load_seconds = 0.000592033 (n=3, missing=0)
+  prefill_seconds = 0.067041 (n=3, missing=0)
+  decode_seconds = 3.806764 (n=3, missing=0)
+  uncached_prefill_tokens_per_second = 902.0543560495838 (n=3, missing=0)
+  server_decode_tokens_per_second = 67.24871833399706 (n=3, missing=0)
+  package_size_bytes = 6550825550 (n=1, missing=0)
+  unloaded_vram_mib = 3044 (n=1, missing=0)
+  loaded_idle_vram_mib = 9409 (n=1, missing=0)
+  incremental_vram_mib = 6365 (n=1, missing=0)
+  loaded_idle_free_vram_mib = 6902 (n=1, missing=0)
+  model-1-warmup-1 completed, generated=256, stop=length, thinking=no_thinking_observed
+  model-1-prompt-1 completed, generated=256, stop=length, thinking=no_thinking_observed
+  model-1-prompt-2 completed, generated=256, stop=length, thinking=no_thinking_observed
+  model-1-prompt-3 completed, generated=256, stop=length, thinking=no_thinking_observed
+
+qwen3.5:9b-q8_0 (completed)
+  input_tokens = 62 (n=3, missing=0)
+  cached_input_tokens = 0 (n=3, missing=0)
+  uncached_input_tokens = 62 (n=3, missing=0)
+  generated_tokens = 256 (n=3, missing=0)
+  cache_hit_ratio = 0.0 (n=3, missing=0)
+  ttfc_seconds = 0.16679303900036757 (n=3, missing=0)
+  end_to_end_seconds = 6.319485349999923 (n=3, missing=0)
+  load_seconds = 0.000610732 (n=3, missing=0)
+  prefill_seconds = 0.095983 (n=3, missing=0)
+  decode_seconds = 6.139772 (n=3, missing=0)
+  uncached_prefill_tokens_per_second = 645.9477199087338 (n=3, missing=0)
+  server_decode_tokens_per_second = 41.69535937165094 (n=3, missing=0)
+  package_size_bytes = 10449218124 (n=1, missing=0)
+  unloaded_vram_mib = 3028 (n=1, missing=0)
+  loaded_idle_vram_mib = 12766 (n=1, missing=0)
+  incremental_vram_mib = 9738 (n=1, missing=0)
+  loaded_idle_free_vram_mib = 3545 (n=1, missing=0)
+  model-2-warmup-1 completed, generated=256, stop=length, thinking=no_thinking_observed
+  model-2-prompt-1 completed, generated=256, stop=length, thinking=no_thinking_observed
+  model-2-prompt-2 completed, generated=256, stop=length, thinking=no_thinking_observed
+  model-2-prompt-3 completed, generated=256, stop=length, thinking=no_thinking_observed
+
+deepseek-r1:8b-0528-qwen3-q4_K_M (completed)
+  input_tokens = 53 (n=3, missing=0)
+  cached_input_tokens = 2 (n=3, missing=0)
+  uncached_input_tokens = 50 (n=3, missing=0)
+  generated_tokens = 256 (n=3, missing=0)
+  cache_hit_ratio = 0.04081632653061224 (n=3, missing=0)
+  ttfc_seconds = unavailable (n=0, missing=3)
+  end_to_end_seconds = 4.10152891800044 (n=3, missing=0)
+  load_seconds = 0.000559467 (n=3, missing=0)
+  prefill_seconds = 0.043851 (n=3, missing=0)
+  decode_seconds = 4.023947 (n=3, missing=0)
+  uncached_prefill_tokens_per_second = 1140.2248523408816 (n=3, missing=0)
+  server_decode_tokens_per_second = 63.619128184342394 (n=3, missing=0)
+  package_size_bytes = 5225376047 (n=1, missing=0)
+  unloaded_vram_mib = 3234 (n=1, missing=0)
+  loaded_idle_vram_mib = 8572 (n=1, missing=0)
+  incremental_vram_mib = 5338 (n=1, missing=0)
+  loaded_idle_free_vram_mib = 7739 (n=1, missing=0)
+  model-3-warmup-1 completed, generated=256, stop=length, thinking=thinking_observed_despite_think_false
+  model-3-prompt-1 completed, generated=256, stop=length, thinking=thinking_observed_despite_think_false
+  model-3-prompt-2 completed, generated=256, stop=length, thinking=thinking_observed_despite_think_false
+  model-3-prompt-3 completed, generated=256, stop=length, thinking=thinking_observed_despite_think_false
+
+Server decode throughput may include reasoning tokens. TTFC uses visible output.
+Device-wide VRAM snapshots reflect all GPU users. Package size is disk metadata.

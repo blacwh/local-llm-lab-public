@@ -1,0 +1,48 @@
+{
+  "criteria": {
+    "mutable_default_argument": "Identifies the mutable default set.",
+    "persistence_across_calls": "Explains that IDs added during one call persist into later calls that omit seen.",
+    "correct_independent_implementation": "Creates per-call state and keeps the first job per ID in input order."
+  },
+  "reviews": [
+    {
+      "model": "qwen3.5:9b",
+      "request_id": "model-1-prompt-1",
+      "answer": "model-1-prompt-1-visible.txt",
+      "status": "pending_manual_review",
+      "points": {
+        "mutable_default_argument": null,
+        "persistence_across_calls": null,
+        "correct_independent_implementation": null
+      },
+      "total_out_of_3": null,
+      "review_notes": ""
+    },
+    {
+      "model": "qwen3.5:9b-q8_0",
+      "request_id": "model-2-prompt-1",
+      "answer": "model-2-prompt-1-visible.txt",
+      "status": "pending_manual_review",
+      "points": {
+        "mutable_default_argument": null,
+        "persistence_across_calls": null,
+        "correct_independent_implementation": null
+      },
+      "total_out_of_3": null,
+      "review_notes": ""
+    },
+    {
+      "model": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+      "request_id": "model-3-prompt-1",
+      "answer": "model-3-prompt-1-visible.txt",
+      "status": "pending_manual_review",
+      "points": {
+        "mutable_default_argument": null,
+        "persistence_across_calls": null,
+        "correct_independent_implementation": null
+      },
+      "total_out_of_3": null,
+      "review_notes": ""
+    }
+  ]
+}

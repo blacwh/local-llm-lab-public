@@ -1,0 +1,26 @@
+{
+  "default": {
+    "model": "qwen3.5:9b",
+    "context": 4096,
+    "default_output": 512,
+    "max_output": 2048,
+    "think": false,
+    "keep_alive": "5m"
+  },
+  "high-precision": {
+    "model": "qwen3.5:9b-q8_0",
+    "context": 4096,
+    "default_output": 512,
+    "max_output": 2048,
+    "think": false,
+    "keep_alive": "5m"
+  },
+  "reasoning": {
+    "model": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+    "context": 8192,
+    "default_output": 2048,
+    "max_output": 4096,
+    "think": true,
+    "keep_alive": "5m"
+  }
+}

@@ -1,0 +1,6 @@
+case,endpoint,think,context,output_budget,status,error,http_status,thinking_control_rejected,native_thinking_field_present,native_thinking_nonempty,raw_thinking_tags_present,answer_produced,answer_assessment,answer_correct,budget_exhausted_without_answer,generated_tokens,done_reason,cached_input_tokens,ttfc_seconds,end_to_end_seconds,elapsed_seconds,visible_answer_file
+A1,/api/generate,false,4096,2048,completed,,200,False,False,False,True,True,correct,True,False,989,stop,0,13.9298966260003,14.114526837000085,14.114719934999812,A1-visible.txt
+A2,/api/chat,false,4096,2048,completed,,200,False,True,True,False,True,correct,True,False,989,stop,0,13.976250249000259,14.15844808699967,14.158514505999847,A2-visible.txt
+A3,/api/generate,omitted,4096,2048,completed,,200,False,True,True,False,True,correct,True,False,989,stop,0,13.828250051000396,14.011621616000411,14.011786973000198,A3-visible.txt
+A4,/api/chat,true,4096,2048,completed,,200,False,True,True,False,True,correct,True,False,989,stop,0,13.890109799999664,14.071079172000282,14.071163620999869,A4-visible.txt
+B,/api/chat,true,8192,4096,completed,,200,False,True,True,False,False,,,True,4096,length,0,,63.86903910699948,63.8691112359993,B-visible.txt

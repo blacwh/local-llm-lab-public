@@ -1,0 +1,39 @@
+{
+  "experiment": "input length scaling",
+  "request_timeout_seconds": 300,
+  "concurrent_requests": 1,
+  "levels": [
+    128,
+    512,
+    1024,
+    2048,
+    3072
+  ],
+  "records_by_target": {
+    "128": 4,
+    "512": 24,
+    "1024": 52,
+    "2048": 105,
+    "3072": 160
+  },
+  "cache_contamination_threshold": 0.05,
+  "order_seed": 42,
+  "prompt_seed": 723,
+  "request": {
+    "model": "qwen3.5:9b",
+    "stream": true,
+    "think": false,
+    "keep_alive": "5m",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 128,
+      "temperature": 0,
+      "seed": 42
+    }
+  },
+  "endpoint": "http://127.0.0.1:11434/api/generate",
+  "mode": "formal",
+  "warm_up_requests": 1,
+  "planned_sweep_requests": 25,
+  "observed_axis_field": "prompt_eval_count"
+}

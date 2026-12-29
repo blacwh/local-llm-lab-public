@@ -1,0 +1,10 @@
+model,task,request_id,status,visible_answer_file,has_visible_answer,budget_exhausted_without_visible_answer,generated_tokens,stop_reason,thinking_behavior,end_to_end_seconds,evaluation_status,json_parse_success,json_schema_valid,json_values_correct
+qwen3.5:9b,code_understanding,model-1-prompt-1,completed,model-1-prompt-1-visible.txt,True,False,386,stop,no_thinking_observed,5.9199868779996905,pending_manual_review,,,
+qwen3.5:9b,code_generation,model-1-prompt-2,completed,model-1-prompt-2-visible.txt,True,False,180,stop,no_thinking_observed,2.8295508119999795,pending_approval,,,
+qwen3.5:9b,structured_output,model-1-prompt-3,completed,model-1-prompt-3-visible.txt,True,False,67,stop,no_thinking_observed,1.1647666529997878,validated,True,True,True
+qwen3.5:9b-q8_0,code_understanding,model-2-prompt-1,completed,model-2-prompt-1-visible.txt,True,False,478,stop,no_thinking_observed,11.326360259000467,pending_manual_review,,,
+qwen3.5:9b-q8_0,code_generation,model-2-prompt-2,completed,model-2-prompt-2-visible.txt,True,False,156,stop,no_thinking_observed,3.8234557509995284,pending_approval,,,
+qwen3.5:9b-q8_0,structured_output,model-2-prompt-3,completed,model-2-prompt-3-visible.txt,True,False,67,stop,no_thinking_observed,1.703612243999487,validated,True,True,True
+deepseek-r1:8b-0528-qwen3-q4_K_M,code_understanding,model-3-prompt-1,completed,model-3-prompt-1-visible.txt,False,True,2048,length,thinking_observed_despite_think_false,29.873802467000132,pending_manual_review,,,
+deepseek-r1:8b-0528-qwen3-q4_K_M,code_generation,model-3-prompt-2,completed,model-3-prompt-2-visible.txt,True,False,1886,stop,thinking_observed_despite_think_false,28.46210159199927,pending_approval,,,
+deepseek-r1:8b-0528-qwen3-q4_K_M,structured_output,model-3-prompt-3,completed,model-3-prompt-3-visible.txt,True,False,622,stop,thinking_observed_despite_think_false,9.607827904999795,validated,False,,

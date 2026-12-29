@@ -1,0 +1,10 @@
+{
+  "experiment": "chapter03-deepseek-compatibility",
+  "model": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+  "id_prefix": "6995872bfe4c",
+  "quantization": "Q4_K_M",
+  "arithmetic_prompt": "What is 17 multiplied by 23? Return the final answer in one sentence.",
+  "quality_prompt_source": "benchmarks/configs/quality-evaluation.json",
+  "request_timeout_seconds": 300,
+  "vram_stabilization": {}
+}

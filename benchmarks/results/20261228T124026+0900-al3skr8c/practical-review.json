@@ -1,0 +1,16 @@
+{
+  "criteria": {
+    "mutable_default_argument": "Identifies the mutable default set.",
+    "persistence_across_calls": "Explains that IDs added during one call persist into later calls that omit seen.",
+    "correct_independent_implementation": "Creates per-call state and keeps the first job per ID in input order."
+  },
+  "points": {
+    "mutable_default_argument": null,
+    "persistence_across_calls": null,
+    "correct_independent_implementation": null
+  },
+  "total_out_of_3": null,
+  "review_notes": "",
+  "answer_file": "B-visible.txt",
+  "status": "unavailable"
+}

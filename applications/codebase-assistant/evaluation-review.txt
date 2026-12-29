@@ -1,0 +1,50 @@
+{
+  "reference_facts": {
+    "Q1": {
+      "facts": [
+        "One asyncio lock per gateway worker guards a single shared inference slot for streaming and non-streaming chat.",
+        "An overlapping valid request receives HTTP 429 immediately without queuing. Leaving the admission context releases the slot, including on failure or cancellation."
+      ],
+      "sources": ["api/service.py:69-100", "api/sse.py:23-40", "api/sse.py:56-68"]
+    },
+    "Q2": {
+      "facts": [
+        "An unknown model alias raises HTTP 404 (Unknown model alias).",
+        "A max_tokens value above the selected policy maximum raises HTTP 422 before inference. The default alias allows up to 2048, distinct from this evaluation's 1024 request."
+      ],
+      "sources": ["api/service.py:77-85", "api/models.json:2-8"]
+    },
+    "Q3": {
+      "facts": [
+        "GET /health reports gateway liveness with HTTP 200 and status ok without querying Ollama.",
+        "GET /ready checks the Ollama /api/tags inventory for the default model. It returns 200 ready when present or 503 for an unavailable inventory or missing default. It does not run inference."
+      ],
+      "sources": ["api/main.py:65-77", "api/ollama.py:55-65"]
+    },
+    "Q4": {
+      "facts": [
+        "Before the first SSE event the gateway can return an HTTP error with JSON detail. Examples include 502 for an invalid upstream response, 503 for connection failure and 504 for timeout.",
+        "Once headers are sent the HTTP status stays 200. The gateway attempts a terminal SSE error event with status and detail instead of done. Any previous output is partial."
+      ],
+      "sources": ["api/main.py:61-63", "api/sse.py:42-70", "api/ollama.py:43-58"]
+    },
+    "Q5": {
+      "facts": [
+        "The gateway forwards the current request's messages and retains no conversation history across requests. Model keep_alive controls residency.",
+        "The client should retain relevant system, user and assistant turns and resend them in order with the new question, within the applicable limits."
+      ],
+      "sources": ["api/main.py:91-98", "api/service.py:77-100", "api/schemas.py:35-50"]
+    }
+  },
+  "verification": "Chapter 04 integration observed the concurrent 429, alias 404, budget 422 and successful health and readiness checks. Other branches are source-derived. Local record in scratch/gateway-integration/20261228T173435+0900-756dxxzg/summary.txt.",
+  "rubric": {
+    "correctness": ["Wrong or no correct substantive fact", "Some correct facts but a material error or misleading claim", "Substantive claims agree with the implementation"],
+    "specificity": ["Generic or no concrete details", "One relevant implementation detail", "Precise mechanisms, conditions or outcomes for the question"],
+    "completeness": ["No core part answered", "One core part covered or a material omission", "Both reference points covered without material omission"],
+    "unsupported_factual_claims": "List unsupported claims and explain the gap. Use an empty list when none are found.",
+    "uncertainty_appropriate": "Use true or false according to whether uncertainty matches available evidence. Explain overconfidence or unnecessary abstention.",
+    "citation_validity": "Use valid, mixed, invalid or not_applicable after manually checking cited paths and ranges against supplied evidence.",
+    "citation_support": "Use full, partial, none or not_applicable. Read the cited lines and explain which claims they support. Valid ranges alone do not establish support.",
+    "instructions": "Score independently for both conditions. Array positions are 0, 1 and 2. Preserve failures and status. Judge visible partial text as given. For no assessable answer mark unscorable, explain in notes and leave scores null. Do not infer missing content. Set review_status to reviewed or unscorable after inspection. Approve only safe answer copies for sharing."
+  }
+}

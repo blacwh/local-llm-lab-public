@@ -1,0 +1,11 @@
+Context allocation scaling (pilot)
+Status: completed
+2048-1: completed; idle free VRAM 5546 MiB; incremental VRAM 6136 MiB; sampled peak VRAM 10766.0 MiB
+4096-1: completed; idle free VRAM 5491 MiB; incremental VRAM 6387 MiB; sampled peak VRAM 10824.0 MiB
+8192-1: completed; idle free VRAM 5213 MiB; incremental VRAM 6671 MiB; sampled peak VRAM 11101.0 MiB
+16384-1: completed; idle free VRAM 4943 MiB; incremental VRAM 6911 MiB; sampled peak VRAM 11373.0 MiB
+32768-1: completed; idle free VRAM 4404 MiB; incremental VRAM 7451 MiB; sampled peak VRAM 11916.0 MiB
+
+Sampled VRAM maxima describe only sampled instants.
+Manual cleanup if the baseline is still loaded and no client needs it:
+OLLAMA_HOST=127.0.0.1:11434 ollama stop qwen3.5:9b

@@ -1,0 +1,21 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a concise technical assistant."
+    },
+    {
+      "role": "user",
+      "content": "Explain why a local LLM server can be accessed through HTTP in two sentences."
+    }
+  ],
+  "stream": false,
+  "think": false,
+  "keep_alive": "0",
+  "options": {
+    "num_ctx": 4096,
+    "num_predict": 128,
+    "temperature": 0
+  }
+}

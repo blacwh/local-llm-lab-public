@@ -1,0 +1,9 @@
+{
+  "ticket_id": "API-042",
+  "service": "payments",
+  "http_status": 503,
+  "priority": "high",
+  "status": "open",
+  "team": "platform",
+  "assignee": null
+}

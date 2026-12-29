@@ -1,0 +1,7 @@
+Chapter 03.5 DeepSeek compatibility (completed)
+A1 /api/generate think=false: completed, native thinking=False, inline tags=True, visible answer=True, tokens=989, stop=stop, assessment=correct
+A2 /api/chat think=false: completed, native thinking=True, inline tags=False, visible answer=True, tokens=989, stop=stop, assessment=correct
+A3 /api/generate think=omitted: completed, native thinking=True, inline tags=False, visible answer=True, tokens=989, stop=stop, assessment=correct
+A4 /api/chat think=true: completed, native thinking=True, inline tags=False, visible answer=True, tokens=989, stop=stop, assessment=correct
+B /api/chat think=true: completed, native thinking=True, inline tags=False, visible answer=False, tokens=4096, stop=length, assessment=None
+Experiment B is a usability demonstration at a different context and output budget.

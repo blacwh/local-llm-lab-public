@@ -1,0 +1,25 @@
+Cold versus warm potentially cached pilot
+Two planned measurements with the same prompt; uncached prefill is not controlled.
+Started: 2026-12-26T13:08:09.656707+09:00
+Run status: completed
+
+cold_model_unloaded: completed
+TTFC (s): 15.115928780000104
+Client end-to-end (s): 17.284183998001026
+Server load (s): 14.918615469
+Output tokens: 128
+Done reason: length
+Decode (tokens/s): 59.04347721798206
+Uncached prefill (tokens/s): 215.00527025113664
+
+warm_model_loaded_potentially_cached: completed
+TTFC (s): 0.1528296409996983
+Client end-to-end (s): 2.337707443999534
+Server load (s): 0.000679682
+Output tokens: 128
+Done reason: length
+Decode (tokens/s): 58.62687611728857
+Uncached prefill (tokens/s): 53.41167044999332
+
+If you are finished using the model and no other client needs it, unload it manually:
+OLLAMA_HOST=127.0.0.1:11434 ollama stop qwen3.5:9b

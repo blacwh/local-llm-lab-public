@@ -1,0 +1,122 @@
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:10.800100584Z","response":"A","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:10.846067312Z","response":" **","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:10.8677985Z","response":"hash","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:10.883575364Z","response":" table","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:10.900131147Z","response":"**","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:10.916085014Z","response":" is","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:10.932680565Z","response":" a","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:10.948650652Z","response":" data","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:10.965072572Z","response":" structure","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:10.981437895Z","response":" that","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:10.99752786Z","response":" implements","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.014010841Z","response":" an","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.03035563Z","response":" associative","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.046386964Z","response":" array","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.062950668Z","response":" abstract","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.079316358Z","response":" data","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.095644573Z","response":" type","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.111852735Z","response":",","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.128428456Z","response":" a","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.144744943Z","response":" structure","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.160891328Z","response":" that","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.176934539Z","response":" can","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.19326622Z","response":" map","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.20989188Z","response":" keys","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.226159722Z","response":" to","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.242657424Z","response":" values","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.259116822Z","response":".","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.274974872Z","response":" It","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.291485417Z","response":" allows","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.30741948Z","response":" for","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.323642571Z","response":" efficient","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.339496819Z","response":" insertion","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.356096839Z","response":",","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.372247373Z","response":" deletion","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.388891142Z","response":",","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.404751301Z","response":" and","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.421777583Z","response":" lookup","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.437438984Z","response":" operations","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.453329294Z","response":",","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.469076373Z","response":" typically","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.485962407Z","response":" achieving","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.501697318Z","response":" average","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.517959179Z","response":"-case","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.53381689Z","response":" time","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.550035543Z","response":" complexities","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.566215817Z","response":" of","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.582837487Z","response":" $","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.598928491Z","response":"O","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.615018915Z","response":"(","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.631438129Z","response":"1","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.648000566Z","response":")","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.663864186Z","response":"$.","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.696691208Z","response":"\n\nHere","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.713321406Z","response":" is","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.729393887Z","response":" a","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.746041409Z","response":" detailed","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.761934694Z","response":" technical","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.778333579Z","response":" breakdown","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.794251752Z","response":" of","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.810745716Z","response":" how","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.826973772Z","response":" hash","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.843225493Z","response":" tables","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.859260056Z","response":" work","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.875596372Z","response":",","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.891651937Z","response":" covering","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.907864322Z","response":" hash","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.923993755Z","response":" functions","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.940183882Z","response":",","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.956040929Z","response":" collision","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.972708786Z","response":" resolution","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:11.988801258Z","response":" strategies","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.005043765Z","response":",","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.021179431Z","response":" time","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.037273075Z","response":" complexity","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.053159842Z","response":" analysis","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.069802761Z","response":",","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.085751518Z","response":" and","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.102242308Z","response":" practical","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.118754901Z","response":" applications","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.135106222Z","response":".","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.167305487Z","response":"\n\n---","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.199848697Z","response":"\n\n###","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.232248077Z","response":" 1","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.248173782Z","response":".","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.264361698Z","response":" Core","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.280263713Z","response":" Components","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.312397845Z","response":"\n\nA","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.329115042Z","response":" hash","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.344934571Z","response":" table","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.361453231Z","response":" consists","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.37731222Z","response":" of","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.394073016Z","response":" two","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.410863813Z","response":" primary","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.427437013Z","response":" components","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.443847021Z","response":":","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.477117743Z","response":"\n1","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.493738082Z","response":".","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.52612024Z","response":"  **","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.542520611Z","response":"The","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.559034706Z","response":" Array","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.575080578Z","response":" (","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.591530398Z","response":"Bucket","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.607571474Z","response":" Storage","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.624066195Z","response":"):**","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.639979947Z","response":" A","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.656157384Z","response":" fixed","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.672065343Z","response":"-size","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.688182628Z","response":" array","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.703999017Z","response":" where","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.720510157Z","response":" each","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.736440585Z","response":" index","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.753065623Z","response":" is","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.769044715Z","response":" called","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.785401522Z","response":" a","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.80129129Z","response":" \"","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.817891584Z","response":"bucket","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.833823666Z","response":"\"","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.850292527Z","response":" or","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.866651179Z","response":" \"","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.883159928Z","response":"slot","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.89922098Z","response":".\"","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-26T04:24:12.899451302Z","response":"","done":true,"done_reason":"length","context":[248045,846,198,814,20139,1204,264,5010,1898,4138,11,2583,5010,5568,11,18188,10616,11,854,22373,11,321,14542,15019,8098,13,38256,264,11346,10597,15673,13,248046,198,248045,74455,198,248068,271,248069,271,32,2972,8038,1898,332,369,264,795,5759,421,5004,449,66571,1287,7859,795,913,11,264,5759,421,628,2336,6679,310,2663,13,1049,5954,364,10727,34736,11,34872,11,321,18054,7289,11,10813,30027,5289,37208,854,80172,314,393,46,7,16,8,12576,271,8160,369,264,11346,10597,29006,314,1204,5010,12269,944,11,17661,5010,5568,11,18188,10616,14400,11,854,22373,6157,11,321,14542,8098,13,271,4277,271,13962,220,16,13,9237,32956,271,32,5010,1898,16661,314,1330,5839,6599,25,198,16,13,220,2972,760,2816,318,34825,14269,188912,357,8097,6948,1287,1332,1754,1857,369,2512,264,328,29420,1,466,328,20877,1149],"total_duration":13496974585,"load_duration":11171094474,"prompt_eval_count":41,"prompt_eval_cached_count":0,"prompt_eval_duration":222721000,"eval_count":128,"eval_duration":2099286999}

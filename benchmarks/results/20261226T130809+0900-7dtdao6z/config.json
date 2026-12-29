@@ -1,0 +1,23 @@
+{
+  "experiment": "cold versus warm potentially cached",
+  "request_timeout_seconds": 300,
+  "request": {
+    "model": "qwen3.5:9b",
+    "prompt": "Explain how a hash table works, including hash functions, collision resolution, time complexity, and practical programming applications. Provide a detailed technical explanation.",
+    "stream": true,
+    "think": false,
+    "keep_alive": "5m",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 128,
+      "temperature": 0,
+      "seed": 42
+    }
+  },
+  "endpoint": "http://127.0.0.1:11434/api/generate",
+  "sequence": [
+    "cold_model_unloaded",
+    "warm_model_loaded_potentially_cached"
+  ],
+  "warm_up_requests": 0
+}

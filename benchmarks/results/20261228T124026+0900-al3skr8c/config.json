@@ -1,0 +1,25 @@
+{
+  "experiment": "chapter03-deepseek-compatibility",
+  "model": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+  "id_prefix": "6995872bfe4c",
+  "quantization": "Q4_K_M",
+  "arithmetic_prompt": "What is 17 multiplied by 23? Return the final answer in one sentence.",
+  "quality_prompt_source": "benchmarks/configs/quality-evaluation.json",
+  "request_timeout_seconds": 300,
+  "vram_stabilization": {
+    "interval_seconds": 0.5,
+    "timeout_seconds": 10,
+    "stable_samples": 3,
+    "tolerance_mib": 64,
+    "minimum_release_mib": 256
+  },
+  "practical_prompt": "Review this Python function:\n\ndef unique_jobs(jobs, seen=set()):\n    result = []\n    for job in jobs:\n        if job[\"id\"] not in seen:\n            seen.add(job[\"id\"])\n            result.append(job)\n    return result\n\nThe intended behavior is to remove duplicate job IDs within each individual call while preserving order. Calls must be independent. Identify the bug, explain what can happen on consecutive calls, and provide a corrected implementation.",
+  "resource_guards": {
+    "minimum_unloaded_free_vram_mib": 8192,
+    "minimum_loaded_free_vram_mib": 1536,
+    "minimum_available_ram_mib": 4096
+  },
+  "allow_model_unload": true,
+  "issue_lead": "https://github.com/ollama/ollama/issues/18044",
+  "localhost_server": "http://127.0.0.1:11434"
+}

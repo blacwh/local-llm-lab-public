@@ -1,0 +1,69 @@
+Controlled cold, warm fresh, and warm cached benchmark
+Started: 2026-12-26T13:23:59.323178+09:00
+Run status: completed
+Cold refers to model residency. OS file caches are left in place.
+
+Per-request status and observed token counts
+Trial 1 cold_fresh (prompt A): completed; input 41, cached 0, uncached 41, output 128; cache no_reuse_observed, matches phase expectation True
+Trial 1 warm_fresh (prompt B): completed; input 43, cached 0, uncached 43, output 128; cache no_reuse_observed, matches phase expectation None
+Trial 1 warm_cached (prompt B): completed; input 43, cached 39, uncached 4, output 128; cache reuse_observed, matches phase expectation True
+Trial 2 cold_fresh (prompt B): completed; input 43, cached 0, uncached 43, output 128; cache no_reuse_observed, matches phase expectation True
+Trial 2 warm_fresh (prompt A): completed; input 41, cached 0, uncached 41, output 128; cache no_reuse_observed, matches phase expectation None
+Trial 2 warm_cached (prompt A): completed; input 41, cached 37, uncached 4, output 128; cache reuse_observed, matches phase expectation True
+Trial 3 cold_fresh (prompt A): completed; input 41, cached 0, uncached 41, output 128; cache no_reuse_observed, matches phase expectation True
+Trial 3 warm_fresh (prompt B): completed; input 43, cached 0, uncached 43, output 128; cache no_reuse_observed, matches phase expectation None
+Trial 3 warm_cached (prompt B): completed; input 43, cached 39, uncached 4, output 128; cache reuse_observed, matches phase expectation True
+Trial 4 cold_fresh (prompt B): completed; input 43, cached 0, uncached 43, output 128; cache no_reuse_observed, matches phase expectation True
+Trial 4 warm_fresh (prompt A): completed; input 41, cached 0, uncached 41, output 128; cache no_reuse_observed, matches phase expectation None
+Trial 4 warm_cached (prompt A): completed; input 41, cached 37, uncached 4, output 128; cache reuse_observed, matches phase expectation True
+Trial 5 cold_fresh (prompt A): completed; input 41, cached 0, uncached 41, output 128; cache no_reuse_observed, matches phase expectation True
+Trial 5 warm_fresh (prompt B): completed; input 43, cached 0, uncached 43, output 128; cache no_reuse_observed, matches phase expectation None
+Trial 5 warm_cached (prompt B): completed; input 43, cached 39, uncached 4, output 128; cache reuse_observed, matches phase expectation True
+
+cold_fresh: planned=5, successful=5, failed=0, precondition_failed=0, precondition_interrupted=0, artifact_failed=0, not_reached=0
+Metric | Valid | Missing | Median | Mean | Sample SD | Min | Max
+ttfc_seconds | 5 | 0 | 3.94175 | 5.98076 | 3.52522 | 3.41336 | 11.3987
+end_to_end_seconds | 5 | 0 | 6.02768 | 8.0753 | 3.53843 | 5.49118 | 13.4991
+load_seconds | 5 | 0 | 3.82464 | 5.83278 | 3.47819 | 3.29507 | 11.1711
+prefill_seconds | 5 | 0 | 0.12328 | 0.144711 | 0.0471827 | 0.10802 | 0.222721
+decode_seconds | 5 | 0 | 2.07985 | 2.09075 | 0.0227203 | 2.07118 | 2.12672
+decode_tokens_per_second | 5 | 0 | 61.5428 | 61.2277 | 0.659969 | 60.1867 | 61.8004
+cache_hit_ratio | 5 | 0 | 0 | 0 | 0 | 0 | 0
+device_vram_delta_mib | 5 | 0 | 5 | 1254.6 | 2812.67 | -28 | 6286
+prompt_eval_count | 5 | 0 | 41 | 41.8 | 1.09545 | 41 | 43
+prompt_eval_cached_count | 5 | 0 | 0 | 0 | 0 | 0 | 0
+uncached_prompt_tokens | 5 | 0 | 41 | 41.8 | 1.09545 | 41 | 43
+eval_count | 5 | 0 | 128 | 128 | 0 | 128 | 128
+
+warm_fresh: planned=5, successful=5, failed=0, precondition_failed=0, precondition_interrupted=0, artifact_failed=0, not_reached=0
+Metric | Valid | Missing | Median | Mean | Sample SD | Min | Max
+ttfc_seconds | 5 | 0 | 0.220195 | 0.222344 | 0.0382103 | 0.16219 | 0.261319
+end_to_end_seconds | 5 | 0 | 2.321 | 2.3504 | 0.12013 | 2.23651 | 2.55307
+load_seconds | 5 | 0 | 0.000736161 | 0.00674611 | 0.0135895 | 0.000549347 | 0.0310547
+prefill_seconds | 5 | 0 | 0.086476 | 0.0895178 | 0.0091192 | 0.080522 | 0.099805
+decode_seconds | 5 | 0 | 2.08123 | 2.12188 | 0.0955679 | 2.07294 | 2.29259
+decode_tokens_per_second | 5 | 0 | 61.502 | 60.4164 | 2.56721 | 55.8321 | 61.748
+cache_hit_ratio | 5 | 0 | 0 | 0 | 0 | 0 | 0
+device_vram_delta_mib | 5 | 0 | -5 | 3.6 | 16.5771 | -5 | 33
+prompt_eval_count | 5 | 0 | 43 | 42.2 | 1.09545 | 41 | 43
+prompt_eval_cached_count | 5 | 0 | 0 | 0 | 0 | 0 | 0
+uncached_prompt_tokens | 5 | 0 | 43 | 42.2 | 1.09545 | 41 | 43
+eval_count | 5 | 0 | 128 | 128 | 0 | 128 | 128
+
+warm_cached: planned=5, successful=5, failed=0, precondition_failed=0, precondition_interrupted=0, artifact_failed=0, not_reached=0
+Metric | Valid | Missing | Median | Mean | Sample SD | Min | Max
+ttfc_seconds | 5 | 0 | 0.207683 | 0.20055 | 0.0204408 | 0.165795 | 0.219478
+end_to_end_seconds | 5 | 0 | 2.49903 | 2.47858 | 0.0405082 | 2.41816 | 2.51772
+load_seconds | 5 | 0 | 0.000573683 | 0.000591198 | 5.08114e-05 | 0.000552235 | 0.000680334
+prefill_seconds | 5 | 0 | 0.073523 | 0.0820872 | 0.0231192 | 0.065651 | 0.122636
+decode_seconds | 5 | 0 | 2.2921 | 2.27689 | 0.0379118 | 2.20926 | 2.29727
+decode_tokens_per_second | 5 | 0 | 55.8441 | 56.2298 | 0.957368 | 55.7183 | 57.938
+cache_hit_ratio | 5 | 0 | 0.906977 | 0.905162 | 0.00248541 | 0.902439 | 0.906977
+device_vram_delta_mib | 5 | 0 | 0 | -2 | 3.4641 | -8 | 0
+prompt_eval_count | 5 | 0 | 43 | 42.2 | 1.09545 | 41 | 43
+prompt_eval_cached_count | 5 | 0 | 39 | 38.2 | 1.09545 | 37 | 39
+uncached_prompt_tokens | 5 | 0 | 4 | 4 | 0 | 4 | 4
+eval_count | 5 | 0 | 128 | 128 | 0 | 128 | 128
+
+If you are finished using the model and no other client needs it, unload it manually:
+OLLAMA_HOST=127.0.0.1:11434 ollama stop qwen3.5:9b

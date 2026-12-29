@@ -1,0 +1,3990 @@
+{
+  "started_at": "2026-12-28T12:08:13.316976+09:00",
+  "status": "completed",
+  "error": null,
+  "environment": {
+    "system": "Linux",
+    "distribution": "Ubuntu 22.04.3 LTS",
+    "kernel_release": "6.18.58.1-microsoft-standard-WSL2",
+    "wsl_kernel_detected": true,
+    "python_version": "3.10.12",
+    "host_memory": {
+      "observed_at": "2026-12-28T12:08:13.317095+09:00",
+      "value": {
+        "total_ram_mib": 20001.86328125,
+        "available_ram_mib": 12717.6796875,
+        "free_swap_mib": 4095.83203125,
+        "total_swap_mib": 4096.0
+      },
+      "error": null
+    }
+  },
+  "models": [
+    {
+      "spec": {
+        "tag": "qwen3.5:9b",
+        "id_prefix": "56671c2ab938",
+        "quantization": "Q4_K_M"
+      },
+      "status": "completed",
+      "requests": [
+        {
+          "id": "model-1-warmup-1",
+          "phase": "warmup",
+          "request": {
+            "stream": true,
+            "think": false,
+            "keep_alive": "5m",
+            "options": {
+              "num_ctx": 4096,
+              "num_predict": 256,
+              "temperature": 0,
+              "seed": 42,
+              "top_k": 20,
+              "top_p": 0.95,
+              "repeat_penalty": 1.0,
+              "presence_penalty": 0
+            },
+            "model": "qwen3.5:9b"
+          },
+          "before": {
+            "captured_at": "2026-12-28T12:08:15.473652+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:08:15.473679+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:08:15.474312+09:00",
+              "value": {
+                "name": "qwen3.5:9b",
+                "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+                "size_bytes": 6550825550,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "parameter_size": "9.0B",
+                  "quantization_level": "Q4_K_M"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:08:15.476716+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 3044,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:08:15.535493+09:00",
+              "error": null,
+              "loaded_entry_count": 0
+            },
+            "loaded_model": null,
+            "host_memory": {
+              "observed_at": "2026-12-28T12:08:15.547901+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 12643.7734375,
+                "free_swap_mib": 4095.83203125,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "status": "completed",
+          "error": null,
+          "http_status": 200,
+          "think_option_rejected": false,
+          "client": {
+            "request_started_at": "2026-12-28T12:08:15.548162+09:00",
+            "request_start_monotonic_seconds": 5437.422485148,
+            "first_content_monotonic_seconds": 5449.338924294,
+            "stream_complete_monotonic_seconds": 5453.180271292,
+            "ttfc_seconds": 11.916439145999902,
+            "end_to_end_seconds": 15.75778614399951,
+            "thinking_observed": false
+          },
+          "server": {
+            "durations_ns": {
+              "total_duration": 15755963835,
+              "load_duration": 11734118843,
+              "prompt_eval_duration": 168441000,
+              "eval_duration": 3841566000
+            },
+            "durations_seconds": {
+              "total_duration": 15.755963835,
+              "load_duration": 11.734118843,
+              "prompt_eval_duration": 0.168441,
+              "eval_duration": 3.841566
+            },
+            "eval_count": 256,
+            "done_reason": "length",
+            "prompt_eval_count": 38,
+            "prompt_eval_cached_count": 0,
+            "uncached_prompt_tokens": 38,
+            "decode_tokens_per_second": 66.63949024954927,
+            "uncached_prefill_tokens_per_second": 225.59828070362914
+          },
+          "after": {
+            "captured_at": "2026-12-28T12:08:31.306329+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:08:31.320444+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:08:31.320873+09:00",
+              "value": {
+                "name": "qwen3.5:9b",
+                "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+                "size_bytes": 6550825550,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "parameter_size": "9.0B",
+                  "quantization_level": "Q4_K_M"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:08:31.323013+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 9409,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:08:31.306349+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "qwen3.5:9b",
+              "id": "56671c2ab938",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:08:31.378161+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 11621.2578125,
+                "free_swap_mib": 4095.83203125,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "cache": {
+            "status": "no_reuse_observed",
+            "hit_ratio": 0.0
+          },
+          "metrics": {
+            "input_tokens": 38,
+            "cached_input_tokens": 0,
+            "uncached_input_tokens": 38,
+            "generated_tokens": 256,
+            "cache_hit_ratio": 0.0,
+            "ttfc_seconds": 11.916439145999902,
+            "end_to_end_seconds": 15.75778614399951,
+            "load_seconds": 11.734118843,
+            "prefill_seconds": 0.168441,
+            "decode_seconds": 3.841566,
+            "uncached_prefill_tokens_per_second": 225.59828070362914,
+            "server_decode_tokens_per_second": 66.63949024954927
+          },
+          "early_output_stop": false,
+          "thinking_behavior": "no_thinking_observed"
+        },
+        {
+          "id": "model-1-prompt-1",
+          "phase": "measurement",
+          "prompt_id": 1,
+          "request": {
+            "stream": true,
+            "think": false,
+            "keep_alive": "5m",
+            "options": {
+              "num_ctx": 4096,
+              "num_predict": 256,
+              "temperature": 0,
+              "seed": 42,
+              "top_k": 20,
+              "top_p": 0.95,
+              "repeat_penalty": 1.0,
+              "presence_penalty": 0
+            },
+            "model": "qwen3.5:9b"
+          },
+          "before": {
+            "captured_at": "2026-12-28T12:08:31.378315+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:08:31.378322+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:08:31.378832+09:00",
+              "value": {
+                "name": "qwen3.5:9b",
+                "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+                "size_bytes": 6550825550,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "parameter_size": "9.0B",
+                  "quantization_level": "Q4_K_M"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:08:31.381020+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 9409,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:08:31.415834+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "qwen3.5:9b",
+              "id": "56671c2ab938",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:08:31.427902+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 11605.3046875,
+                "free_swap_mib": 4095.83203125,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "status": "completed",
+          "error": null,
+          "http_status": 200,
+          "think_option_rejected": false,
+          "client": {
+            "request_started_at": "2026-12-28T12:08:31.428140+09:00",
+            "request_start_monotonic_seconds": 5453.302463759,
+            "first_content_monotonic_seconds": 5453.438708793,
+            "stream_complete_monotonic_seconds": 5457.226728572,
+            "ttfc_seconds": 0.13624503400023968,
+            "end_to_end_seconds": 3.9242648130002635,
+            "thinking_observed": false
+          },
+          "server": {
+            "durations_ns": {
+              "total_duration": 3921941155,
+              "load_duration": 629372,
+              "prompt_eval_duration": 66915000,
+              "eval_duration": 3786109000
+            },
+            "durations_seconds": {
+              "total_duration": 3.921941155,
+              "load_duration": 0.000629372,
+              "prompt_eval_duration": 0.066915,
+              "eval_duration": 3.786109
+            },
+            "eval_count": 256,
+            "done_reason": "length",
+            "prompt_eval_count": 63,
+            "prompt_eval_cached_count": 0,
+            "uncached_prompt_tokens": 63,
+            "decode_tokens_per_second": 67.61559162718241,
+            "uncached_prefill_tokens_per_second": 941.492938802959
+          },
+          "after": {
+            "captured_at": "2026-12-28T12:08:35.352660+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:08:35.367701+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:08:35.368173+09:00",
+              "value": {
+                "name": "qwen3.5:9b",
+                "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+                "size_bytes": 6550825550,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "parameter_size": "9.0B",
+                  "quantization_level": "Q4_K_M"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:08:35.370524+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 9410,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:08:35.352686+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "qwen3.5:9b",
+              "id": "56671c2ab938",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:08:35.409913+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 11484.41015625,
+                "free_swap_mib": 4095.82421875,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "cache": {
+            "status": "no_reuse_observed",
+            "hit_ratio": 0.0
+          },
+          "metrics": {
+            "input_tokens": 63,
+            "cached_input_tokens": 0,
+            "uncached_input_tokens": 63,
+            "generated_tokens": 256,
+            "cache_hit_ratio": 0.0,
+            "ttfc_seconds": 0.13624503400023968,
+            "end_to_end_seconds": 3.9242648130002635,
+            "load_seconds": 0.000629372,
+            "prefill_seconds": 0.066915,
+            "decode_seconds": 3.786109,
+            "uncached_prefill_tokens_per_second": 941.492938802959,
+            "server_decode_tokens_per_second": 67.61559162718241
+          },
+          "early_output_stop": false,
+          "thinking_behavior": "no_thinking_observed"
+        },
+        {
+          "id": "model-1-prompt-2",
+          "phase": "measurement",
+          "prompt_id": 2,
+          "request": {
+            "stream": true,
+            "think": false,
+            "keep_alive": "5m",
+            "options": {
+              "num_ctx": 4096,
+              "num_predict": 256,
+              "temperature": 0,
+              "seed": 42,
+              "top_k": 20,
+              "top_p": 0.95,
+              "repeat_penalty": 1.0,
+              "presence_penalty": 0
+            },
+            "model": "qwen3.5:9b"
+          },
+          "before": {
+            "captured_at": "2026-12-28T12:08:35.410122+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:08:35.410135+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:08:35.410739+09:00",
+              "value": {
+                "name": "qwen3.5:9b",
+                "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+                "size_bytes": 6550825550,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "parameter_size": "9.0B",
+                  "quantization_level": "Q4_K_M"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:08:35.413007+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 9410,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:08:35.447234+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "qwen3.5:9b",
+              "id": "56671c2ab938",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:08:35.459449+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 11476.546875,
+                "free_swap_mib": 4095.82421875,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "status": "completed",
+          "error": null,
+          "http_status": 200,
+          "think_option_rejected": false,
+          "client": {
+            "request_started_at": "2026-12-28T12:08:35.459687+09:00",
+            "request_start_monotonic_seconds": 5457.334011299,
+            "first_content_monotonic_seconds": 5457.467757192,
+            "stream_complete_monotonic_seconds": 5461.291555129,
+            "ttfc_seconds": 0.1337458930001958,
+            "end_to_end_seconds": 3.9575438299998495,
+            "thinking_observed": false
+          },
+          "server": {
+            "durations_ns": {
+              "total_duration": 3955818883,
+              "load_duration": 592033,
+              "prompt_eval_duration": 67041000,
+              "eval_duration": 3822413000
+            },
+            "durations_seconds": {
+              "total_duration": 3.955818883,
+              "load_duration": 0.000592033,
+              "prompt_eval_duration": 0.067041,
+              "eval_duration": 3.822413
+            },
+            "eval_count": 256,
+            "done_reason": "length",
+            "prompt_eval_count": 58,
+            "prompt_eval_cached_count": 0,
+            "uncached_prompt_tokens": 58,
+            "decode_tokens_per_second": 66.97340135668229,
+            "uncached_prefill_tokens_per_second": 865.1422263987708
+          },
+          "after": {
+            "captured_at": "2026-12-28T12:08:39.417518+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:08:39.431547+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:08:39.432001+09:00",
+              "value": {
+                "name": "qwen3.5:9b",
+                "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+                "size_bytes": 6550825550,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "parameter_size": "9.0B",
+                  "quantization_level": "Q4_K_M"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:08:39.434456+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 9410,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:08:39.417540+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "qwen3.5:9b",
+              "id": "56671c2ab938",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:08:39.471818+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 11365.328125,
+                "free_swap_mib": 4095.82421875,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "cache": {
+            "status": "no_reuse_observed",
+            "hit_ratio": 0.0
+          },
+          "metrics": {
+            "input_tokens": 58,
+            "cached_input_tokens": 0,
+            "uncached_input_tokens": 58,
+            "generated_tokens": 256,
+            "cache_hit_ratio": 0.0,
+            "ttfc_seconds": 0.1337458930001958,
+            "end_to_end_seconds": 3.9575438299998495,
+            "load_seconds": 0.000592033,
+            "prefill_seconds": 0.067041,
+            "decode_seconds": 3.822413,
+            "uncached_prefill_tokens_per_second": 865.1422263987708,
+            "server_decode_tokens_per_second": 66.97340135668229
+          },
+          "early_output_stop": false,
+          "thinking_behavior": "no_thinking_observed"
+        },
+        {
+          "id": "model-1-prompt-3",
+          "phase": "measurement",
+          "prompt_id": 3,
+          "request": {
+            "stream": true,
+            "think": false,
+            "keep_alive": "5m",
+            "options": {
+              "num_ctx": 4096,
+              "num_predict": 256,
+              "temperature": 0,
+              "seed": 42,
+              "top_k": 20,
+              "top_p": 0.95,
+              "repeat_penalty": 1.0,
+              "presence_penalty": 0
+            },
+            "model": "qwen3.5:9b"
+          },
+          "before": {
+            "captured_at": "2026-12-28T12:08:39.471959+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:08:39.471968+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:08:39.472482+09:00",
+              "value": {
+                "name": "qwen3.5:9b",
+                "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+                "size_bytes": 6550825550,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "parameter_size": "9.0B",
+                  "quantization_level": "Q4_K_M"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:08:39.474638+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 9410,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:08:39.509774+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "qwen3.5:9b",
+              "id": "56671c2ab938",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:08:39.522346+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 11365.31640625,
+                "free_swap_mib": 4095.82421875,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "status": "completed",
+          "error": null,
+          "http_status": 200,
+          "think_option_rejected": false,
+          "client": {
+            "request_started_at": "2026-12-28T12:08:39.522599+09:00",
+            "request_start_monotonic_seconds": 5461.396922131,
+            "first_content_monotonic_seconds": 5461.532249936,
+            "stream_complete_monotonic_seconds": 5465.340407814,
+            "ttfc_seconds": 0.13532780500008812,
+            "end_to_end_seconds": 3.94348568300029,
+            "thinking_observed": false
+          },
+          "server": {
+            "durations_ns": {
+              "total_duration": 3941664866,
+              "load_duration": 567054,
+              "prompt_eval_duration": 68732000,
+              "eval_duration": 3806764000
+            },
+            "durations_seconds": {
+              "total_duration": 3.941664866,
+              "load_duration": 0.000567054,
+              "prompt_eval_duration": 0.068732,
+              "eval_duration": 3.806764
+            },
+            "eval_count": 256,
+            "done_reason": "length",
+            "prompt_eval_count": 62,
+            "prompt_eval_cached_count": 0,
+            "uncached_prompt_tokens": 62,
+            "decode_tokens_per_second": 67.24871833399706,
+            "uncached_prefill_tokens_per_second": 902.0543560495838
+          },
+          "after": {
+            "captured_at": "2026-12-28T12:08:43.466330+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:08:43.480935+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:08:43.481393+09:00",
+              "value": {
+                "name": "qwen3.5:9b",
+                "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+                "size_bytes": 6550825550,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "parameter_size": "9.0B",
+                  "quantization_level": "Q4_K_M"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:08:43.483493+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 9410,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:08:43.466351+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "qwen3.5:9b",
+              "id": "56671c2ab938",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:08:43.521480+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 11256.0703125,
+                "free_swap_mib": 4095.82421875,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "cache": {
+            "status": "no_reuse_observed",
+            "hit_ratio": 0.0
+          },
+          "metrics": {
+            "input_tokens": 62,
+            "cached_input_tokens": 0,
+            "uncached_input_tokens": 62,
+            "generated_tokens": 256,
+            "cache_hit_ratio": 0.0,
+            "ttfc_seconds": 0.13532780500008812,
+            "end_to_end_seconds": 3.94348568300029,
+            "load_seconds": 0.000567054,
+            "prefill_seconds": 0.068732,
+            "decode_seconds": 3.806764,
+            "uncached_prefill_tokens_per_second": 902.0543560495838,
+            "server_decode_tokens_per_second": 67.24871833399706
+          },
+          "early_output_stop": false,
+          "thinking_behavior": "no_thinking_observed"
+        }
+      ],
+      "installation": {
+        "observed_at": "2026-12-28T12:08:13.317583+09:00",
+        "value": {
+          "name": "qwen3.5:9b",
+          "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+          "size_bytes": 6550825550,
+          "details": {
+            "format": "gguf",
+            "family": "qwen35",
+            "parameter_size": "9.0B",
+            "quantization_level": "Q4_K_M"
+          }
+        },
+        "error": null
+      },
+      "package_size_bytes": 6550825550,
+      "thinking_capabilities": {
+        "observed_at": "2026-12-28T12:08:13.336512+09:00",
+        "value": {
+          "capabilities": [
+            "completion",
+            "vision",
+            "tools",
+            "thinking"
+          ],
+          "thinking_controls": {
+            "values": [
+              false,
+              true
+            ],
+            "default": true
+          }
+        },
+        "error": null
+      },
+      "thinking_policy": "request_false",
+      "prepare": {
+        "initial_snapshot": {
+          "captured_at": "2026-12-28T12:08:13.337987+09:00",
+          "requested_context": 4096,
+          "ollama_version": {
+            "observed_at": "2026-12-28T12:08:13.338001+09:00",
+            "value": "0.40.4",
+            "error": null
+          },
+          "installed_model": {
+            "observed_at": "2026-12-28T12:08:13.338381+09:00",
+            "value": {
+              "name": "qwen3.5:9b",
+              "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+              "size_bytes": 6550825550,
+              "details": {
+                "format": "gguf",
+                "family": "qwen35",
+                "parameter_size": "9.0B",
+                "quantization_level": "Q4_K_M"
+              }
+            },
+            "error": null
+          },
+          "gpu_devices": {
+            "observed_at": "2026-12-28T12:08:13.340850+09:00",
+            "value": [
+              {
+                "index": 0,
+                "name": "NVIDIA GeForce RTX 5060 Ti",
+                "driver_version": "610.88",
+                "used_vram_mib": 3297,
+                "total_vram_mib": 16311,
+                "unavailable_vram_fields": {}
+              }
+            ],
+            "error": null
+          },
+          "ollama_ps": {
+            "observed_at": "2026-12-28T12:08:13.400694+09:00",
+            "error": null,
+            "loaded_entry_count": 0
+          },
+          "loaded_model": null,
+          "host_memory": {
+            "observed_at": "2026-12-28T12:08:13.412988+09:00",
+            "value": {
+              "total_ram_mib": 20001.86328125,
+              "available_ram_mib": 12693.99609375,
+              "free_swap_mib": 4095.83203125,
+              "total_swap_mib": 4096.0
+            },
+            "error": null
+          }
+        },
+        "vram_baseline": {
+          "status": "verified",
+          "reason": null,
+          "samples": [
+            {
+              "elapsed_seconds": 0.06429507299981196,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:08:13.413111+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3297,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": null
+            },
+            {
+              "elapsed_seconds": 0.5585122709999268,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:08:13.913599+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3298,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": null
+            },
+            {
+              "elapsed_seconds": 1.0596867839994957,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:08:14.413764+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3040,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": null
+            },
+            {
+              "elapsed_seconds": 1.5559246729999359,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:08:14.914274+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3044,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": null
+            },
+            {
+              "elapsed_seconds": 2.060520770999574,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:08:15.414757+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3044,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": null
+            }
+          ],
+          "release_required": false,
+          "duration_seconds": 2.060537901000316
+        },
+        "final_snapshot": {
+          "captured_at": "2026-12-28T12:08:15.473652+09:00",
+          "requested_context": 4096,
+          "ollama_version": {
+            "observed_at": "2026-12-28T12:08:15.473679+09:00",
+            "value": "0.40.4",
+            "error": null
+          },
+          "installed_model": {
+            "observed_at": "2026-12-28T12:08:15.474312+09:00",
+            "value": {
+              "name": "qwen3.5:9b",
+              "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+              "size_bytes": 6550825550,
+              "details": {
+                "format": "gguf",
+                "family": "qwen35",
+                "parameter_size": "9.0B",
+                "quantization_level": "Q4_K_M"
+              }
+            },
+            "error": null
+          },
+          "gpu_devices": {
+            "observed_at": "2026-12-28T12:08:15.476716+09:00",
+            "value": [
+              {
+                "index": 0,
+                "name": "NVIDIA GeForce RTX 5060 Ti",
+                "driver_version": "610.88",
+                "used_vram_mib": 3044,
+                "total_vram_mib": 16311,
+                "unavailable_vram_fields": {}
+              }
+            ],
+            "error": null
+          },
+          "ollama_ps": {
+            "observed_at": "2026-12-28T12:08:15.535493+09:00",
+            "error": null,
+            "loaded_entry_count": 0
+          },
+          "loaded_model": null,
+          "host_memory": {
+            "observed_at": "2026-12-28T12:08:15.547901+09:00",
+            "value": {
+              "total_ram_mib": 20001.86328125,
+              "available_ram_mib": 12643.7734375,
+              "free_swap_mib": 4095.83203125,
+              "total_swap_mib": 4096.0
+            },
+            "error": null
+          }
+        },
+        "status": "verified"
+      },
+      "unloaded_vram_mib": 3044,
+      "loaded_idle": {
+        "captured_at": "2026-12-28T12:08:31.306329+09:00",
+        "requested_context": 4096,
+        "ollama_version": {
+          "observed_at": "2026-12-28T12:08:31.320444+09:00",
+          "value": "0.40.4",
+          "error": null
+        },
+        "installed_model": {
+          "observed_at": "2026-12-28T12:08:31.320873+09:00",
+          "value": {
+            "name": "qwen3.5:9b",
+            "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+            "size_bytes": 6550825550,
+            "details": {
+              "format": "gguf",
+              "family": "qwen35",
+              "parameter_size": "9.0B",
+              "quantization_level": "Q4_K_M"
+            }
+          },
+          "error": null
+        },
+        "gpu_devices": {
+          "observed_at": "2026-12-28T12:08:31.323013+09:00",
+          "value": [
+            {
+              "index": 0,
+              "name": "NVIDIA GeForce RTX 5060 Ti",
+              "driver_version": "610.88",
+              "used_vram_mib": 9409,
+              "total_vram_mib": 16311,
+              "unavailable_vram_fields": {}
+            }
+          ],
+          "error": null
+        },
+        "ollama_ps": {
+          "observed_at": "2026-12-28T12:08:31.306349+09:00",
+          "error": null,
+          "loaded_entry_count": 1
+        },
+        "loaded_model": {
+          "name": "qwen3.5:9b",
+          "id": "56671c2ab938",
+          "context": 4096,
+          "processor": "100% GPU"
+        },
+        "host_memory": {
+          "observed_at": "2026-12-28T12:08:31.378161+09:00",
+          "value": {
+            "total_ram_mib": 20001.86328125,
+            "available_ram_mib": 11621.2578125,
+            "free_swap_mib": 4095.83203125,
+            "total_swap_mib": 4096.0
+          },
+          "error": null
+        }
+      },
+      "loaded_idle_vram_mib": 9409,
+      "loaded_idle_free_vram_mib": 6902,
+      "incremental_vram_mib": 6365,
+      "cleanup": {
+        "initial_snapshot": {
+          "captured_at": "2026-12-28T12:08:43.521621+09:00",
+          "requested_context": 4096,
+          "ollama_version": {
+            "observed_at": "2026-12-28T12:08:43.521629+09:00",
+            "value": "0.40.4",
+            "error": null
+          },
+          "installed_model": {
+            "observed_at": "2026-12-28T12:08:43.522190+09:00",
+            "value": {
+              "name": "qwen3.5:9b",
+              "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+              "size_bytes": 6550825550,
+              "details": {
+                "format": "gguf",
+                "family": "qwen35",
+                "parameter_size": "9.0B",
+                "quantization_level": "Q4_K_M"
+              }
+            },
+            "error": null
+          },
+          "gpu_devices": {
+            "observed_at": "2026-12-28T12:08:43.524886+09:00",
+            "value": [
+              {
+                "index": 0,
+                "name": "NVIDIA GeForce RTX 5060 Ti",
+                "driver_version": "610.88",
+                "used_vram_mib": 9410,
+                "total_vram_mib": 16311,
+                "unavailable_vram_fields": {}
+              }
+            ],
+            "error": null
+          },
+          "ollama_ps": {
+            "observed_at": "2026-12-28T12:08:43.558031+09:00",
+            "error": null,
+            "loaded_entry_count": 1
+          },
+          "loaded_model": {
+            "name": "qwen3.5:9b",
+            "id": "56671c2ab938",
+            "context": 4096,
+            "processor": "100% GPU"
+          },
+          "host_memory": {
+            "observed_at": "2026-12-28T12:08:43.570223+09:00",
+            "value": {
+              "total_ram_mib": 20001.86328125,
+              "available_ram_mib": 11248.5703125,
+              "free_swap_mib": 4095.82421875,
+              "total_swap_mib": 4096.0
+            },
+            "error": null
+          }
+        },
+        "stop": {
+          "ollama_host": "127.0.0.1:11434",
+          "started_at": "2026-12-28T12:08:43.570362+09:00",
+          "error": null,
+          "finished_at": "2026-12-28T12:08:43.589947+09:00"
+        },
+        "immediate_post_stop_snapshot": {
+          "captured_at": "2026-12-28T12:08:43.589970+09:00",
+          "requested_context": 4096,
+          "ollama_version": {
+            "observed_at": "2026-12-28T12:08:43.589977+09:00",
+            "value": "0.40.4",
+            "error": null
+          },
+          "installed_model": {
+            "observed_at": "2026-12-28T12:08:43.590529+09:00",
+            "value": {
+              "name": "qwen3.5:9b",
+              "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+              "size_bytes": 6550825550,
+              "details": {
+                "format": "gguf",
+                "family": "qwen35",
+                "parameter_size": "9.0B",
+                "quantization_level": "Q4_K_M"
+              }
+            },
+            "error": null
+          },
+          "gpu_devices": {
+            "observed_at": "2026-12-28T12:08:43.593510+09:00",
+            "value": [
+              {
+                "index": 0,
+                "name": "NVIDIA GeForce RTX 5060 Ti",
+                "driver_version": "610.88",
+                "used_vram_mib": 9410,
+                "total_vram_mib": 16311,
+                "unavailable_vram_fields": {}
+              }
+            ],
+            "error": null
+          },
+          "ollama_ps": {
+            "observed_at": "2026-12-28T12:08:43.629001+09:00",
+            "error": null,
+            "loaded_entry_count": 0
+          },
+          "loaded_model": null,
+          "host_memory": {
+            "observed_at": "2026-12-28T12:08:43.830781+09:00",
+            "value": {
+              "total_ram_mib": 20001.86328125,
+              "available_ram_mib": 12678.484375,
+              "free_swap_mib": 4095.82421875,
+              "total_swap_mib": 4096.0
+            },
+            "error": null
+          }
+        },
+        "vram_baseline": {
+          "status": "verified",
+          "reason": null,
+          "samples": [
+            {
+              "elapsed_seconds": 0.0579085910003414,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:08:43.830928+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3023,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": 6387
+            },
+            {
+              "elapsed_seconds": 0.5356041710001591,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:08:44.331432+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3149,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": 6261
+            },
+            {
+              "elapsed_seconds": 1.0393703710005866,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:08:44.831939+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3040,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": 6370
+            },
+            {
+              "elapsed_seconds": 1.5560608790001424,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:08:45.332469+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3028,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": 6382
+            },
+            {
+              "elapsed_seconds": 2.0577059320003173,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:08:45.832960+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3028,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": 6382
+            }
+          ],
+          "release_required": true,
+          "duration_seconds": 2.057728232000045
+        },
+        "final_snapshot": {
+          "captured_at": "2026-12-28T12:08:45.888659+09:00",
+          "requested_context": 4096,
+          "ollama_version": {
+            "observed_at": "2026-12-28T12:08:45.888685+09:00",
+            "value": "0.40.4",
+            "error": null
+          },
+          "installed_model": {
+            "observed_at": "2026-12-28T12:08:45.889331+09:00",
+            "value": {
+              "name": "qwen3.5:9b",
+              "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+              "size_bytes": 6550825550,
+              "details": {
+                "format": "gguf",
+                "family": "qwen35",
+                "parameter_size": "9.0B",
+                "quantization_level": "Q4_K_M"
+              }
+            },
+            "error": null
+          },
+          "gpu_devices": {
+            "observed_at": "2026-12-28T12:08:45.891584+09:00",
+            "value": [
+              {
+                "index": 0,
+                "name": "NVIDIA GeForce RTX 5060 Ti",
+                "driver_version": "610.88",
+                "used_vram_mib": 3028,
+                "total_vram_mib": 16311,
+                "unavailable_vram_fields": {}
+              }
+            ],
+            "error": null
+          },
+          "ollama_ps": {
+            "observed_at": "2026-12-28T12:08:45.944770+09:00",
+            "error": null,
+            "loaded_entry_count": 0
+          },
+          "loaded_model": null,
+          "host_memory": {
+            "observed_at": "2026-12-28T12:08:45.956511+09:00",
+            "value": {
+              "total_ram_mib": 20001.86328125,
+              "available_ram_mib": 12368.0859375,
+              "free_swap_mib": 4095.82421875,
+              "total_swap_mib": 4096.0
+            },
+            "error": null
+          }
+        },
+        "status": "verified"
+      }
+    },
+    {
+      "spec": {
+        "tag": "qwen3.5:9b-q8_0",
+        "id_prefix": "a8ee95bc3592",
+        "quantization": "Q8_0"
+      },
+      "status": "completed",
+      "requests": [
+        {
+          "id": "model-2-warmup-1",
+          "phase": "warmup",
+          "request": {
+            "stream": true,
+            "think": false,
+            "keep_alive": "5m",
+            "options": {
+              "num_ctx": 4096,
+              "num_predict": 256,
+              "temperature": 0,
+              "seed": 42,
+              "top_k": 20,
+              "top_p": 0.95,
+              "repeat_penalty": 1.0,
+              "presence_penalty": 0
+            },
+            "model": "qwen3.5:9b-q8_0"
+          },
+          "before": {
+            "captured_at": "2026-12-28T12:08:47.082313+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:08:47.082336+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:08:47.083009+09:00",
+              "value": {
+                "name": "qwen3.5:9b-q8_0",
+                "digest": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a",
+                "size_bytes": 10449218124,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "parameter_size": "9.0B",
+                  "quantization_level": "Q8_0"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:08:47.085117+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 3028,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:08:47.137472+09:00",
+              "error": null,
+              "loaded_entry_count": 0
+            },
+            "loaded_model": null,
+            "host_memory": {
+              "observed_at": "2026-12-28T12:08:47.149382+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 12397.4453125,
+                "free_swap_mib": 4095.82421875,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "status": "completed",
+          "error": null,
+          "http_status": 200,
+          "think_option_rejected": false,
+          "client": {
+            "request_started_at": "2026-12-28T12:08:47.149636+09:00",
+            "request_start_monotonic_seconds": 5469.023958842,
+            "first_content_monotonic_seconds": 5482.741193411,
+            "stream_complete_monotonic_seconds": 5488.757795504,
+            "ttfc_seconds": 13.71723456899963,
+            "end_to_end_seconds": 19.733836661999703,
+            "thinking_observed": false
+          },
+          "server": {
+            "durations_ns": {
+              "total_duration": 19731655877,
+              "load_duration": 8539228758,
+              "prompt_eval_duration": 5174760000,
+              "eval_duration": 6015150000
+            },
+            "durations_seconds": {
+              "total_duration": 19.731655877,
+              "load_duration": 8.539228758,
+              "prompt_eval_duration": 5.17476,
+              "eval_duration": 6.01515
+            },
+            "eval_count": 256,
+            "done_reason": "length",
+            "prompt_eval_count": 38,
+            "prompt_eval_cached_count": 0,
+            "uncached_prompt_tokens": 38,
+            "decode_tokens_per_second": 42.559204674862634,
+            "uncached_prefill_tokens_per_second": 7.34333572957973
+          },
+          "after": {
+            "captured_at": "2026-12-28T12:09:06.883750+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:09:06.897131+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:09:06.897587+09:00",
+              "value": {
+                "name": "qwen3.5:9b-q8_0",
+                "digest": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a",
+                "size_bytes": 10449218124,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "parameter_size": "9.0B",
+                  "quantization_level": "Q8_0"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:09:06.899725+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 12766,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:09:06.883813+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "qwen3.5:9b-q8_0",
+              "id": "a8ee95bc3592",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:09:06.960147+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 11012.703125,
+                "free_swap_mib": 4094.66796875,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "cache": {
+            "status": "no_reuse_observed",
+            "hit_ratio": 0.0
+          },
+          "metrics": {
+            "input_tokens": 38,
+            "cached_input_tokens": 0,
+            "uncached_input_tokens": 38,
+            "generated_tokens": 256,
+            "cache_hit_ratio": 0.0,
+            "ttfc_seconds": 13.71723456899963,
+            "end_to_end_seconds": 19.733836661999703,
+            "load_seconds": 8.539228758,
+            "prefill_seconds": 5.17476,
+            "decode_seconds": 6.01515,
+            "uncached_prefill_tokens_per_second": 7.34333572957973,
+            "server_decode_tokens_per_second": 42.559204674862634
+          },
+          "early_output_stop": false,
+          "thinking_behavior": "no_thinking_observed"
+        },
+        {
+          "id": "model-2-prompt-1",
+          "phase": "measurement",
+          "prompt_id": 1,
+          "request": {
+            "stream": true,
+            "think": false,
+            "keep_alive": "5m",
+            "options": {
+              "num_ctx": 4096,
+              "num_predict": 256,
+              "temperature": 0,
+              "seed": 42,
+              "top_k": 20,
+              "top_p": 0.95,
+              "repeat_penalty": 1.0,
+              "presence_penalty": 0
+            },
+            "model": "qwen3.5:9b-q8_0"
+          },
+          "before": {
+            "captured_at": "2026-12-28T12:09:06.960330+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:09:06.960339+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:09:06.960934+09:00",
+              "value": {
+                "name": "qwen3.5:9b-q8_0",
+                "digest": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a",
+                "size_bytes": 10449218124,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "parameter_size": "9.0B",
+                  "quantization_level": "Q8_0"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:09:06.963210+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 12766,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:09:06.996960+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "qwen3.5:9b-q8_0",
+              "id": "a8ee95bc3592",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:09:07.008645+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 11011.9140625,
+                "free_swap_mib": 4094.66796875,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "status": "completed",
+          "error": null,
+          "http_status": 200,
+          "think_option_rejected": false,
+          "client": {
+            "request_started_at": "2026-12-28T12:09:07.008870+09:00",
+            "request_start_monotonic_seconds": 5488.883193022,
+            "first_content_monotonic_seconds": 5489.061200773,
+            "stream_complete_monotonic_seconds": 5495.202678372,
+            "ttfc_seconds": 0.17800775099931343,
+            "end_to_end_seconds": 6.319485349999923,
+            "thinking_observed": false
+          },
+          "server": {
+            "durations_ns": {
+              "total_duration": 6317368136,
+              "load_duration": 610732,
+              "prompt_eval_duration": 108540000,
+              "eval_duration": 6139772000
+            },
+            "durations_seconds": {
+              "total_duration": 6.317368136,
+              "load_duration": 0.000610732,
+              "prompt_eval_duration": 0.10854,
+              "eval_duration": 6.139772
+            },
+            "eval_count": 256,
+            "done_reason": "length",
+            "prompt_eval_count": 63,
+            "prompt_eval_cached_count": 0,
+            "uncached_prompt_tokens": 63,
+            "decode_tokens_per_second": 41.69535937165094,
+            "uncached_prefill_tokens_per_second": 580.4311774461029
+          },
+          "after": {
+            "captured_at": "2026-12-28T12:09:13.328646+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:09:13.341938+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:09:13.342400+09:00",
+              "value": {
+                "name": "qwen3.5:9b-q8_0",
+                "digest": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a",
+                "size_bytes": 10449218124,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "parameter_size": "9.0B",
+                  "quantization_level": "Q8_0"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:09:13.344527+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 12590,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:09:13.328671+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "qwen3.5:9b-q8_0",
+              "id": "a8ee95bc3592",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:09:13.379521+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 10887.8046875,
+                "free_swap_mib": 4094.67578125,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "cache": {
+            "status": "no_reuse_observed",
+            "hit_ratio": 0.0
+          },
+          "metrics": {
+            "input_tokens": 63,
+            "cached_input_tokens": 0,
+            "uncached_input_tokens": 63,
+            "generated_tokens": 256,
+            "cache_hit_ratio": 0.0,
+            "ttfc_seconds": 0.17800775099931343,
+            "end_to_end_seconds": 6.319485349999923,
+            "load_seconds": 0.000610732,
+            "prefill_seconds": 0.10854,
+            "decode_seconds": 6.139772,
+            "uncached_prefill_tokens_per_second": 580.4311774461029,
+            "server_decode_tokens_per_second": 41.69535937165094
+          },
+          "early_output_stop": false,
+          "thinking_behavior": "no_thinking_observed"
+        },
+        {
+          "id": "model-2-prompt-2",
+          "phase": "measurement",
+          "prompt_id": 2,
+          "request": {
+            "stream": true,
+            "think": false,
+            "keep_alive": "5m",
+            "options": {
+              "num_ctx": 4096,
+              "num_predict": 256,
+              "temperature": 0,
+              "seed": 42,
+              "top_k": 20,
+              "top_p": 0.95,
+              "repeat_penalty": 1.0,
+              "presence_penalty": 0
+            },
+            "model": "qwen3.5:9b-q8_0"
+          },
+          "before": {
+            "captured_at": "2026-12-28T12:09:13.379660+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:09:13.379667+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:09:13.380167+09:00",
+              "value": {
+                "name": "qwen3.5:9b-q8_0",
+                "digest": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a",
+                "size_bytes": 10449218124,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "parameter_size": "9.0B",
+                  "quantization_level": "Q8_0"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:09:13.382314+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 12590,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:09:13.416447+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "qwen3.5:9b-q8_0",
+              "id": "a8ee95bc3592",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:09:13.428960+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 10893.59375,
+                "free_swap_mib": 4094.67578125,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "status": "completed",
+          "error": null,
+          "http_status": 200,
+          "think_option_rejected": false,
+          "client": {
+            "request_started_at": "2026-12-28T12:09:13.429191+09:00",
+            "request_start_monotonic_seconds": 5495.303514691,
+            "first_content_monotonic_seconds": 5495.457662249,
+            "stream_complete_monotonic_seconds": 5501.597674881,
+            "ttfc_seconds": 0.15414755800065905,
+            "end_to_end_seconds": 6.294160190000184,
+            "thinking_observed": false
+          },
+          "server": {
+            "durations_ns": {
+              "total_duration": 6282959270,
+              "load_duration": 600936,
+              "prompt_eval_duration": 86326000,
+              "eval_duration": 6129138000
+            },
+            "durations_seconds": {
+              "total_duration": 6.28295927,
+              "load_duration": 0.000600936,
+              "prompt_eval_duration": 0.086326,
+              "eval_duration": 6.129138
+            },
+            "eval_count": 256,
+            "done_reason": "length",
+            "prompt_eval_count": 58,
+            "prompt_eval_cached_count": 0,
+            "uncached_prompt_tokens": 58,
+            "decode_tokens_per_second": 41.76770044988382,
+            "uncached_prefill_tokens_per_second": 671.871742001251
+          },
+          "after": {
+            "captured_at": "2026-12-28T12:09:19.723567+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:09:19.738430+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:09:19.738913+09:00",
+              "value": {
+                "name": "qwen3.5:9b-q8_0",
+                "digest": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a",
+                "size_bytes": 10449218124,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "parameter_size": "9.0B",
+                  "quantization_level": "Q8_0"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:09:19.742328+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 12596,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:09:19.723590+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "qwen3.5:9b-q8_0",
+              "id": "a8ee95bc3592",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:09:19.777071+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 10772.7421875,
+                "free_swap_mib": 4094.6796875,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "cache": {
+            "status": "no_reuse_observed",
+            "hit_ratio": 0.0
+          },
+          "metrics": {
+            "input_tokens": 58,
+            "cached_input_tokens": 0,
+            "uncached_input_tokens": 58,
+            "generated_tokens": 256,
+            "cache_hit_ratio": 0.0,
+            "ttfc_seconds": 0.15414755800065905,
+            "end_to_end_seconds": 6.294160190000184,
+            "load_seconds": 0.000600936,
+            "prefill_seconds": 0.086326,
+            "decode_seconds": 6.129138,
+            "uncached_prefill_tokens_per_second": 671.871742001251,
+            "server_decode_tokens_per_second": 41.76770044988382
+          },
+          "early_output_stop": false,
+          "thinking_behavior": "no_thinking_observed"
+        },
+        {
+          "id": "model-2-prompt-3",
+          "phase": "measurement",
+          "prompt_id": 3,
+          "request": {
+            "stream": true,
+            "think": false,
+            "keep_alive": "5m",
+            "options": {
+              "num_ctx": 4096,
+              "num_predict": 256,
+              "temperature": 0,
+              "seed": 42,
+              "top_k": 20,
+              "top_p": 0.95,
+              "repeat_penalty": 1.0,
+              "presence_penalty": 0
+            },
+            "model": "qwen3.5:9b-q8_0"
+          },
+          "before": {
+            "captured_at": "2026-12-28T12:09:19.777222+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:09:19.777229+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:09:19.777824+09:00",
+              "value": {
+                "name": "qwen3.5:9b-q8_0",
+                "digest": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a",
+                "size_bytes": 10449218124,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "parameter_size": "9.0B",
+                  "quantization_level": "Q8_0"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:09:19.780425+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 12596,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:09:19.815609+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "qwen3.5:9b-q8_0",
+              "id": "a8ee95bc3592",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:09:19.830564+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 10762.29296875,
+                "free_swap_mib": 4094.6796875,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "status": "completed",
+          "error": null,
+          "http_status": 200,
+          "think_option_rejected": false,
+          "client": {
+            "request_started_at": "2026-12-28T12:09:19.830833+09:00",
+            "request_start_monotonic_seconds": 5501.705156882,
+            "first_content_monotonic_seconds": 5501.871949921,
+            "stream_complete_monotonic_seconds": 5508.441633073,
+            "ttfc_seconds": 0.16679303900036757,
+            "end_to_end_seconds": 6.736476191000293,
+            "thinking_observed": false
+          },
+          "server": {
+            "durations_ns": {
+              "total_duration": 6733625340,
+              "load_duration": 666621,
+              "prompt_eval_duration": 95983000,
+              "eval_duration": 6567335000
+            },
+            "durations_seconds": {
+              "total_duration": 6.73362534,
+              "load_duration": 0.000666621,
+              "prompt_eval_duration": 0.095983,
+              "eval_duration": 6.567335
+            },
+            "eval_count": 256,
+            "done_reason": "length",
+            "prompt_eval_count": 62,
+            "prompt_eval_cached_count": 0,
+            "uncached_prompt_tokens": 62,
+            "decode_tokens_per_second": 38.98080423794431,
+            "uncached_prefill_tokens_per_second": 645.9477199087338
+          },
+          "after": {
+            "captured_at": "2026-12-28T12:09:26.567551+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:09:26.580332+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:09:26.580824+09:00",
+              "value": {
+                "name": "qwen3.5:9b-q8_0",
+                "digest": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a",
+                "size_bytes": 10449218124,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen35",
+                  "parameter_size": "9.0B",
+                  "quantization_level": "Q8_0"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:09:26.582992+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 12855,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:09:26.567579+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "qwen3.5:9b-q8_0",
+              "id": "a8ee95bc3592",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:09:26.619022+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 10660.8125,
+                "free_swap_mib": 4094.68359375,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "cache": {
+            "status": "no_reuse_observed",
+            "hit_ratio": 0.0
+          },
+          "metrics": {
+            "input_tokens": 62,
+            "cached_input_tokens": 0,
+            "uncached_input_tokens": 62,
+            "generated_tokens": 256,
+            "cache_hit_ratio": 0.0,
+            "ttfc_seconds": 0.16679303900036757,
+            "end_to_end_seconds": 6.736476191000293,
+            "load_seconds": 0.000666621,
+            "prefill_seconds": 0.095983,
+            "decode_seconds": 6.567335,
+            "uncached_prefill_tokens_per_second": 645.9477199087338,
+            "server_decode_tokens_per_second": 38.98080423794431
+          },
+          "early_output_stop": false,
+          "thinking_behavior": "no_thinking_observed"
+        }
+      ],
+      "installation": {
+        "observed_at": "2026-12-28T12:08:45.956644+09:00",
+        "value": {
+          "name": "qwen3.5:9b-q8_0",
+          "digest": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a",
+          "size_bytes": 10449218124,
+          "details": {
+            "format": "gguf",
+            "family": "qwen35",
+            "parameter_size": "9.0B",
+            "quantization_level": "Q8_0"
+          }
+        },
+        "error": null
+      },
+      "package_size_bytes": 10449218124,
+      "thinking_capabilities": {
+        "observed_at": "2026-12-28T12:08:45.958829+09:00",
+        "value": {
+          "capabilities": [
+            "completion",
+            "vision",
+            "tools",
+            "thinking"
+          ],
+          "thinking_controls": {
+            "values": [
+              false,
+              true
+            ],
+            "default": true
+          }
+        },
+        "error": null
+      },
+      "thinking_policy": "request_false",
+      "prepare": {
+        "initial_snapshot": {
+          "captured_at": "2026-12-28T12:08:45.960000+09:00",
+          "requested_context": 4096,
+          "ollama_version": {
+            "observed_at": "2026-12-28T12:08:45.960011+09:00",
+            "value": "0.40.4",
+            "error": null
+          },
+          "installed_model": {
+            "observed_at": "2026-12-28T12:08:45.960342+09:00",
+            "value": {
+              "name": "qwen3.5:9b-q8_0",
+              "digest": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a",
+              "size_bytes": 10449218124,
+              "details": {
+                "format": "gguf",
+                "family": "qwen35",
+                "parameter_size": "9.0B",
+                "quantization_level": "Q8_0"
+              }
+            },
+            "error": null
+          },
+          "gpu_devices": {
+            "observed_at": "2026-12-28T12:08:45.962291+09:00",
+            "value": [
+              {
+                "index": 0,
+                "name": "NVIDIA GeForce RTX 5060 Ti",
+                "driver_version": "610.88",
+                "used_vram_mib": 3028,
+                "total_vram_mib": 16311,
+                "unavailable_vram_fields": {}
+              }
+            ],
+            "error": null
+          },
+          "ollama_ps": {
+            "observed_at": "2026-12-28T12:08:46.015016+09:00",
+            "error": null,
+            "loaded_entry_count": 0
+          },
+          "loaded_model": null,
+          "host_memory": {
+            "observed_at": "2026-12-28T12:08:46.027431+09:00",
+            "value": {
+              "total_ram_mib": 20001.86328125,
+              "available_ram_mib": 12367.5,
+              "free_swap_mib": 4095.82421875,
+              "total_swap_mib": 4096.0
+            },
+            "error": null
+          }
+        },
+        "vram_baseline": {
+          "status": "verified",
+          "reason": null,
+          "samples": [
+            {
+              "elapsed_seconds": 0.05466209400037769,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:08:46.027564+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3028,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": null
+            },
+            {
+              "elapsed_seconds": 0.5520837379999648,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:08:46.528068+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3028,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": null
+            },
+            {
+              "elapsed_seconds": 1.0547291880002376,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:08:47.028562+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3028,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": null
+            }
+          ],
+          "release_required": false,
+          "duration_seconds": 1.0547460569996474
+        },
+        "final_snapshot": {
+          "captured_at": "2026-12-28T12:08:47.082313+09:00",
+          "requested_context": 4096,
+          "ollama_version": {
+            "observed_at": "2026-12-28T12:08:47.082336+09:00",
+            "value": "0.40.4",
+            "error": null
+          },
+          "installed_model": {
+            "observed_at": "2026-12-28T12:08:47.083009+09:00",
+            "value": {
+              "name": "qwen3.5:9b-q8_0",
+              "digest": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a",
+              "size_bytes": 10449218124,
+              "details": {
+                "format": "gguf",
+                "family": "qwen35",
+                "parameter_size": "9.0B",
+                "quantization_level": "Q8_0"
+              }
+            },
+            "error": null
+          },
+          "gpu_devices": {
+            "observed_at": "2026-12-28T12:08:47.085117+09:00",
+            "value": [
+              {
+                "index": 0,
+                "name": "NVIDIA GeForce RTX 5060 Ti",
+                "driver_version": "610.88",
+                "used_vram_mib": 3028,
+                "total_vram_mib": 16311,
+                "unavailable_vram_fields": {}
+              }
+            ],
+            "error": null
+          },
+          "ollama_ps": {
+            "observed_at": "2026-12-28T12:08:47.137472+09:00",
+            "error": null,
+            "loaded_entry_count": 0
+          },
+          "loaded_model": null,
+          "host_memory": {
+            "observed_at": "2026-12-28T12:08:47.149382+09:00",
+            "value": {
+              "total_ram_mib": 20001.86328125,
+              "available_ram_mib": 12397.4453125,
+              "free_swap_mib": 4095.82421875,
+              "total_swap_mib": 4096.0
+            },
+            "error": null
+          }
+        },
+        "status": "verified"
+      },
+      "unloaded_vram_mib": 3028,
+      "loaded_idle": {
+        "captured_at": "2026-12-28T12:09:06.883750+09:00",
+        "requested_context": 4096,
+        "ollama_version": {
+          "observed_at": "2026-12-28T12:09:06.897131+09:00",
+          "value": "0.40.4",
+          "error": null
+        },
+        "installed_model": {
+          "observed_at": "2026-12-28T12:09:06.897587+09:00",
+          "value": {
+            "name": "qwen3.5:9b-q8_0",
+            "digest": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a",
+            "size_bytes": 10449218124,
+            "details": {
+              "format": "gguf",
+              "family": "qwen35",
+              "parameter_size": "9.0B",
+              "quantization_level": "Q8_0"
+            }
+          },
+          "error": null
+        },
+        "gpu_devices": {
+          "observed_at": "2026-12-28T12:09:06.899725+09:00",
+          "value": [
+            {
+              "index": 0,
+              "name": "NVIDIA GeForce RTX 5060 Ti",
+              "driver_version": "610.88",
+              "used_vram_mib": 12766,
+              "total_vram_mib": 16311,
+              "unavailable_vram_fields": {}
+            }
+          ],
+          "error": null
+        },
+        "ollama_ps": {
+          "observed_at": "2026-12-28T12:09:06.883813+09:00",
+          "error": null,
+          "loaded_entry_count": 1
+        },
+        "loaded_model": {
+          "name": "qwen3.5:9b-q8_0",
+          "id": "a8ee95bc3592",
+          "context": 4096,
+          "processor": "100% GPU"
+        },
+        "host_memory": {
+          "observed_at": "2026-12-28T12:09:06.960147+09:00",
+          "value": {
+            "total_ram_mib": 20001.86328125,
+            "available_ram_mib": 11012.703125,
+            "free_swap_mib": 4094.66796875,
+            "total_swap_mib": 4096.0
+          },
+          "error": null
+        }
+      },
+      "loaded_idle_vram_mib": 12766,
+      "loaded_idle_free_vram_mib": 3545,
+      "incremental_vram_mib": 9738,
+      "cleanup": {
+        "initial_snapshot": {
+          "captured_at": "2026-12-28T12:09:26.619163+09:00",
+          "requested_context": 4096,
+          "ollama_version": {
+            "observed_at": "2026-12-28T12:09:26.619171+09:00",
+            "value": "0.40.4",
+            "error": null
+          },
+          "installed_model": {
+            "observed_at": "2026-12-28T12:09:26.619633+09:00",
+            "value": {
+              "name": "qwen3.5:9b-q8_0",
+              "digest": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a",
+              "size_bytes": 10449218124,
+              "details": {
+                "format": "gguf",
+                "family": "qwen35",
+                "parameter_size": "9.0B",
+                "quantization_level": "Q8_0"
+              }
+            },
+            "error": null
+          },
+          "gpu_devices": {
+            "observed_at": "2026-12-28T12:09:26.621751+09:00",
+            "value": [
+              {
+                "index": 0,
+                "name": "NVIDIA GeForce RTX 5060 Ti",
+                "driver_version": "610.88",
+                "used_vram_mib": 12855,
+                "total_vram_mib": 16311,
+                "unavailable_vram_fields": {}
+              }
+            ],
+            "error": null
+          },
+          "ollama_ps": {
+            "observed_at": "2026-12-28T12:09:26.656512+09:00",
+            "error": null,
+            "loaded_entry_count": 1
+          },
+          "loaded_model": {
+            "name": "qwen3.5:9b-q8_0",
+            "id": "a8ee95bc3592",
+            "context": 4096,
+            "processor": "100% GPU"
+          },
+          "host_memory": {
+            "observed_at": "2026-12-28T12:09:26.668663+09:00",
+            "value": {
+              "total_ram_mib": 20001.86328125,
+              "available_ram_mib": 10654.7109375,
+              "free_swap_mib": 4094.68359375,
+              "total_swap_mib": 4096.0
+            },
+            "error": null
+          }
+        },
+        "stop": {
+          "ollama_host": "127.0.0.1:11434",
+          "started_at": "2026-12-28T12:09:26.668781+09:00",
+          "error": null,
+          "finished_at": "2026-12-28T12:09:26.685946+09:00"
+        },
+        "immediate_post_stop_snapshot": {
+          "captured_at": "2026-12-28T12:09:26.685966+09:00",
+          "requested_context": 4096,
+          "ollama_version": {
+            "observed_at": "2026-12-28T12:09:26.685973+09:00",
+            "value": "0.40.4",
+            "error": null
+          },
+          "installed_model": {
+            "observed_at": "2026-12-28T12:09:26.686488+09:00",
+            "value": {
+              "name": "qwen3.5:9b-q8_0",
+              "digest": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a",
+              "size_bytes": 10449218124,
+              "details": {
+                "format": "gguf",
+                "family": "qwen35",
+                "parameter_size": "9.0B",
+                "quantization_level": "Q8_0"
+              }
+            },
+            "error": null
+          },
+          "gpu_devices": {
+            "observed_at": "2026-12-28T12:09:26.689498+09:00",
+            "value": [
+              {
+                "index": 0,
+                "name": "NVIDIA GeForce RTX 5060 Ti",
+                "driver_version": "610.88",
+                "used_vram_mib": 12855,
+                "total_vram_mib": 16311,
+                "unavailable_vram_fields": {}
+              }
+            ],
+            "error": null
+          },
+          "ollama_ps": {
+            "observed_at": "2026-12-28T12:09:26.725965+09:00",
+            "error": null,
+            "loaded_entry_count": 0
+          },
+          "loaded_model": null,
+          "host_memory": {
+            "observed_at": "2026-12-28T12:09:27.050925+09:00",
+            "value": {
+              "total_ram_mib": 20001.86328125,
+              "available_ram_mib": 12687.953125,
+              "free_swap_mib": 4094.6875,
+              "total_swap_mib": 4096.0
+            },
+            "error": null
+          }
+        },
+        "vram_baseline": {
+          "status": "verified",
+          "reason": null,
+          "samples": [
+            {
+              "elapsed_seconds": 0.053079878999596986,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:09:27.051094+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3237,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": 9618
+            },
+            {
+              "elapsed_seconds": 0.5489453979998871,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:09:27.551613+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3201,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": 9654
+            },
+            {
+              "elapsed_seconds": 1.070017058999838,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:09:28.052123+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3204,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": 9651
+            }
+          ],
+          "release_required": true,
+          "duration_seconds": 1.0700396490001367
+        },
+        "final_snapshot": {
+          "captured_at": "2026-12-28T12:09:28.121137+09:00",
+          "requested_context": 4096,
+          "ollama_version": {
+            "observed_at": "2026-12-28T12:09:28.121168+09:00",
+            "value": "0.40.4",
+            "error": null
+          },
+          "installed_model": {
+            "observed_at": "2026-12-28T12:09:28.121924+09:00",
+            "value": {
+              "name": "qwen3.5:9b-q8_0",
+              "digest": "a8ee95bc3592ebaa624014ca8b429d25e0ef5f45030dc35786da7ff7e9e1b60a",
+              "size_bytes": 10449218124,
+              "details": {
+                "format": "gguf",
+                "family": "qwen35",
+                "parameter_size": "9.0B",
+                "quantization_level": "Q8_0"
+              }
+            },
+            "error": null
+          },
+          "gpu_devices": {
+            "observed_at": "2026-12-28T12:09:28.124223+09:00",
+            "value": [
+              {
+                "index": 0,
+                "name": "NVIDIA GeForce RTX 5060 Ti",
+                "driver_version": "610.88",
+                "used_vram_mib": 3208,
+                "total_vram_mib": 16311,
+                "unavailable_vram_fields": {}
+              }
+            ],
+            "error": null
+          },
+          "ollama_ps": {
+            "observed_at": "2026-12-28T12:09:28.194798+09:00",
+            "error": null,
+            "loaded_entry_count": 0
+          },
+          "loaded_model": null,
+          "host_memory": {
+            "observed_at": "2026-12-28T12:09:28.209007+09:00",
+            "value": {
+              "total_ram_mib": 20001.86328125,
+              "available_ram_mib": 12592.06640625,
+              "free_swap_mib": 4094.6875,
+              "total_swap_mib": 4096.0
+            },
+            "error": null
+          }
+        },
+        "status": "verified"
+      }
+    },
+    {
+      "spec": {
+        "tag": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+        "id_prefix": "6995872bfe4c",
+        "quantization": "Q4_K_M"
+      },
+      "status": "completed",
+      "requests": [
+        {
+          "id": "model-3-warmup-1",
+          "phase": "warmup",
+          "request": {
+            "stream": true,
+            "think": false,
+            "keep_alive": "5m",
+            "options": {
+              "num_ctx": 4096,
+              "num_predict": 256,
+              "temperature": 0,
+              "seed": 42,
+              "top_k": 20,
+              "top_p": 0.95,
+              "repeat_penalty": 1.0,
+              "presence_penalty": 0
+            },
+            "model": "deepseek-r1:8b-0528-qwen3-q4_K_M"
+          },
+          "before": {
+            "captured_at": "2026-12-28T12:09:29.348240+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:09:29.348268+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:09:29.348904+09:00",
+              "value": {
+                "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+                "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+                "size_bytes": 5225376047,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen3",
+                  "parameter_size": "8.2B",
+                  "quantization_level": "Q4_K_M"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:09:29.365988+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 3234,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:09:29.422086+09:00",
+              "error": null,
+              "loaded_entry_count": 0
+            },
+            "loaded_model": null,
+            "host_memory": {
+              "observed_at": "2026-12-28T12:09:29.434662+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 12565.16796875,
+                "free_swap_mib": 4094.69921875,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "status": "completed",
+          "error": null,
+          "http_status": 200,
+          "think_option_rejected": false,
+          "client": {
+            "request_started_at": "2026-12-28T12:09:29.434934+09:00",
+            "request_start_monotonic_seconds": 5511.30925751,
+            "first_content_monotonic_seconds": null,
+            "stream_complete_monotonic_seconds": 5534.425155316,
+            "ttfc_seconds": null,
+            "end_to_end_seconds": 23.11589780600025,
+            "thinking_observed": true
+          },
+          "server": {
+            "durations_ns": {
+              "total_duration": 23114230721,
+              "load_duration": 12584115172,
+              "prompt_eval_duration": 901142000,
+              "eval_duration": 9613426000
+            },
+            "durations_seconds": {
+              "total_duration": 23.114230721,
+              "load_duration": 12.584115172,
+              "prompt_eval_duration": 0.901142,
+              "eval_duration": 9.613426
+            },
+            "eval_count": 256,
+            "done_reason": "length",
+            "prompt_eval_count": 29,
+            "prompt_eval_cached_count": 0,
+            "uncached_prompt_tokens": 29,
+            "decode_tokens_per_second": 26.629424307213682,
+            "uncached_prefill_tokens_per_second": 32.18138761704593
+          },
+          "after": {
+            "captured_at": "2026-12-28T12:09:52.551083+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:09:52.564864+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:09:52.565296+09:00",
+              "value": {
+                "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+                "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+                "size_bytes": 5225376047,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen3",
+                  "parameter_size": "8.2B",
+                  "quantization_level": "Q4_K_M"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:09:52.567371+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 8572,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:09:52.551106+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+              "id": "6995872bfe4c",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:09:52.619887+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 11622.21484375,
+                "free_swap_mib": 4093.24609375,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "cache": {
+            "status": "no_reuse_observed",
+            "hit_ratio": 0.0
+          },
+          "metrics": {
+            "input_tokens": 29,
+            "cached_input_tokens": 0,
+            "uncached_input_tokens": 29,
+            "generated_tokens": 256,
+            "cache_hit_ratio": 0.0,
+            "ttfc_seconds": null,
+            "end_to_end_seconds": 23.11589780600025,
+            "load_seconds": 12.584115172,
+            "prefill_seconds": 0.901142,
+            "decode_seconds": 9.613426,
+            "uncached_prefill_tokens_per_second": 32.18138761704593,
+            "server_decode_tokens_per_second": 26.629424307213682
+          },
+          "early_output_stop": false,
+          "thinking_behavior": "thinking_observed_despite_think_false"
+        },
+        {
+          "id": "model-3-prompt-1",
+          "phase": "measurement",
+          "prompt_id": 1,
+          "request": {
+            "stream": true,
+            "think": false,
+            "keep_alive": "5m",
+            "options": {
+              "num_ctx": 4096,
+              "num_predict": 256,
+              "temperature": 0,
+              "seed": 42,
+              "top_k": 20,
+              "top_p": 0.95,
+              "repeat_penalty": 1.0,
+              "presence_penalty": 0
+            },
+            "model": "deepseek-r1:8b-0528-qwen3-q4_K_M"
+          },
+          "before": {
+            "captured_at": "2026-12-28T12:09:52.620062+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:09:52.620070+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:09:52.620640+09:00",
+              "value": {
+                "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+                "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+                "size_bytes": 5225376047,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen3",
+                  "parameter_size": "8.2B",
+                  "quantization_level": "Q4_K_M"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:09:52.622843+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 8572,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:09:52.657791+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+              "id": "6995872bfe4c",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:09:52.669809+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 11614.89453125,
+                "free_swap_mib": 4093.24609375,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "status": "completed",
+          "error": null,
+          "http_status": 200,
+          "think_option_rejected": false,
+          "client": {
+            "request_started_at": "2026-12-28T12:09:52.670038+09:00",
+            "request_start_monotonic_seconds": 5534.544360798,
+            "first_content_monotonic_seconds": null,
+            "stream_complete_monotonic_seconds": 5538.645889716,
+            "ttfc_seconds": null,
+            "end_to_end_seconds": 4.10152891800044,
+            "thinking_observed": true
+          },
+          "server": {
+            "durations_ns": {
+              "total_duration": 4099877919,
+              "load_duration": 526603,
+              "prompt_eval_duration": 43851000,
+              "eval_duration": 4023947000
+            },
+            "durations_seconds": {
+              "total_duration": 4.099877919,
+              "load_duration": 0.000526603,
+              "prompt_eval_duration": 0.043851,
+              "eval_duration": 4.023947
+            },
+            "eval_count": 256,
+            "done_reason": "length",
+            "prompt_eval_count": 54,
+            "prompt_eval_cached_count": 4,
+            "uncached_prompt_tokens": 50,
+            "decode_tokens_per_second": 63.619128184342394,
+            "uncached_prefill_tokens_per_second": 1140.2248523408816
+          },
+          "after": {
+            "captured_at": "2026-12-28T12:09:56.771797+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:09:56.799139+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:09:56.799589+09:00",
+              "value": {
+                "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+                "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+                "size_bytes": 5225376047,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen3",
+                  "parameter_size": "8.2B",
+                  "quantization_level": "Q4_K_M"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:09:56.801527+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 8732,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:09:56.771819+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+              "id": "6995872bfe4c",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:09:56.839298+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 11624.2265625,
+                "free_swap_mib": 4093.25,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "cache": {
+            "status": "reuse_observed",
+            "hit_ratio": 0.07407407407407407
+          },
+          "metrics": {
+            "input_tokens": 54,
+            "cached_input_tokens": 4,
+            "uncached_input_tokens": 50,
+            "generated_tokens": 256,
+            "cache_hit_ratio": 0.07407407407407407,
+            "ttfc_seconds": null,
+            "end_to_end_seconds": 4.10152891800044,
+            "load_seconds": 0.000526603,
+            "prefill_seconds": 0.043851,
+            "decode_seconds": 4.023947,
+            "uncached_prefill_tokens_per_second": 1140.2248523408816,
+            "server_decode_tokens_per_second": 63.619128184342394
+          },
+          "early_output_stop": false,
+          "thinking_behavior": "thinking_observed_despite_think_false"
+        },
+        {
+          "id": "model-3-prompt-2",
+          "phase": "measurement",
+          "prompt_id": 2,
+          "request": {
+            "stream": true,
+            "think": false,
+            "keep_alive": "5m",
+            "options": {
+              "num_ctx": 4096,
+              "num_predict": 256,
+              "temperature": 0,
+              "seed": 42,
+              "top_k": 20,
+              "top_p": 0.95,
+              "repeat_penalty": 1.0,
+              "presence_penalty": 0
+            },
+            "model": "deepseek-r1:8b-0528-qwen3-q4_K_M"
+          },
+          "before": {
+            "captured_at": "2026-12-28T12:09:56.839453+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:09:56.839461+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:09:56.840064+09:00",
+              "value": {
+                "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+                "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+                "size_bytes": 5225376047,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen3",
+                  "parameter_size": "8.2B",
+                  "quantization_level": "Q4_K_M"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:09:56.842189+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 8732,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:09:56.878520+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+              "id": "6995872bfe4c",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:09:56.891003+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 11609.94140625,
+                "free_swap_mib": 4093.25,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "status": "completed",
+          "error": null,
+          "http_status": 200,
+          "think_option_rejected": false,
+          "client": {
+            "request_started_at": "2026-12-28T12:09:56.891234+09:00",
+            "request_start_monotonic_seconds": 5538.765556652,
+            "first_content_monotonic_seconds": null,
+            "stream_complete_monotonic_seconds": 5542.945434561,
+            "ttfc_seconds": null,
+            "end_to_end_seconds": 4.1798779090004246,
+            "thinking_observed": true
+          },
+          "server": {
+            "durations_ns": {
+              "total_duration": 4177978320,
+              "load_duration": 559467,
+              "prompt_eval_duration": 29016000,
+              "eval_duration": 4111095999
+            },
+            "durations_seconds": {
+              "total_duration": 4.17797832,
+              "load_duration": 0.000559467,
+              "prompt_eval_duration": 0.029016,
+              "eval_duration": 4.111095999
+            },
+            "eval_count": 256,
+            "done_reason": "length",
+            "prompt_eval_count": 49,
+            "prompt_eval_cached_count": 2,
+            "uncached_prompt_tokens": 47,
+            "decode_tokens_per_second": 62.27049917157627,
+            "uncached_prefill_tokens_per_second": 1619.7959746346844
+          },
+          "after": {
+            "captured_at": "2026-12-28T12:10:01.071377+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:10:01.087063+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:10:01.087579+09:00",
+              "value": {
+                "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+                "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+                "size_bytes": 5225376047,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen3",
+                  "parameter_size": "8.2B",
+                  "quantization_level": "Q4_K_M"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:10:01.089848+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 8773,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:10:01.071401+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+              "id": "6995872bfe4c",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:10:01.131318+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 11566.9296875,
+                "free_swap_mib": 4093.25390625,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "cache": {
+            "status": "reuse_observed",
+            "hit_ratio": 0.04081632653061224
+          },
+          "metrics": {
+            "input_tokens": 49,
+            "cached_input_tokens": 2,
+            "uncached_input_tokens": 47,
+            "generated_tokens": 256,
+            "cache_hit_ratio": 0.04081632653061224,
+            "ttfc_seconds": null,
+            "end_to_end_seconds": 4.1798779090004246,
+            "load_seconds": 0.000559467,
+            "prefill_seconds": 0.029016,
+            "decode_seconds": 4.111095999,
+            "uncached_prefill_tokens_per_second": 1619.7959746346844,
+            "server_decode_tokens_per_second": 62.27049917157627
+          },
+          "early_output_stop": false,
+          "thinking_behavior": "thinking_observed_despite_think_false"
+        },
+        {
+          "id": "model-3-prompt-3",
+          "phase": "measurement",
+          "prompt_id": 3,
+          "request": {
+            "stream": true,
+            "think": false,
+            "keep_alive": "5m",
+            "options": {
+              "num_ctx": 4096,
+              "num_predict": 256,
+              "temperature": 0,
+              "seed": 42,
+              "top_k": 20,
+              "top_p": 0.95,
+              "repeat_penalty": 1.0,
+              "presence_penalty": 0
+            },
+            "model": "deepseek-r1:8b-0528-qwen3-q4_K_M"
+          },
+          "before": {
+            "captured_at": "2026-12-28T12:10:01.131532+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:10:01.131544+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:10:01.132318+09:00",
+              "value": {
+                "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+                "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+                "size_bytes": 5225376047,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen3",
+                  "parameter_size": "8.2B",
+                  "quantization_level": "Q4_K_M"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:10:01.134699+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 8773,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:10:01.182853+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+              "id": "6995872bfe4c",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:10:01.202084+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 11562.015625,
+                "free_swap_mib": 4093.25390625,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "status": "completed",
+          "error": null,
+          "http_status": 200,
+          "think_option_rejected": false,
+          "client": {
+            "request_started_at": "2026-12-28T12:10:01.202404+09:00",
+            "request_start_monotonic_seconds": 5543.076727953,
+            "first_content_monotonic_seconds": null,
+            "stream_complete_monotonic_seconds": 5546.842990599,
+            "ttfc_seconds": null,
+            "end_to_end_seconds": 3.766262645999632,
+            "thinking_observed": true
+          },
+          "server": {
+            "durations_ns": {
+              "total_duration": 3764556192,
+              "load_duration": 1126377,
+              "prompt_eval_duration": 52231000,
+              "eval_duration": 3662687000
+            },
+            "durations_seconds": {
+              "total_duration": 3.764556192,
+              "load_duration": 0.001126377,
+              "prompt_eval_duration": 0.052231,
+              "eval_duration": 3.662687
+            },
+            "eval_count": 256,
+            "done_reason": "length",
+            "prompt_eval_count": 53,
+            "prompt_eval_cached_count": 2,
+            "uncached_prompt_tokens": 51,
+            "decode_tokens_per_second": 69.8940422700602,
+            "uncached_prefill_tokens_per_second": 976.4316210679482
+          },
+          "after": {
+            "captured_at": "2026-12-28T12:10:04.968930+09:00",
+            "requested_context": 4096,
+            "ollama_version": {
+              "observed_at": "2026-12-28T12:10:04.981996+09:00",
+              "value": "0.40.4",
+              "error": null
+            },
+            "installed_model": {
+              "observed_at": "2026-12-28T12:10:04.982439+09:00",
+              "value": {
+                "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+                "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+                "size_bytes": 5225376047,
+                "details": {
+                  "format": "gguf",
+                  "family": "qwen3",
+                  "parameter_size": "8.2B",
+                  "quantization_level": "Q4_K_M"
+                }
+              },
+              "error": null
+            },
+            "gpu_devices": {
+              "observed_at": "2026-12-28T12:10:04.984473+09:00",
+              "value": [
+                {
+                  "index": 0,
+                  "name": "NVIDIA GeForce RTX 5060 Ti",
+                  "driver_version": "610.88",
+                  "used_vram_mib": 8731,
+                  "total_vram_mib": 16311,
+                  "unavailable_vram_fields": {}
+                }
+              ],
+              "error": null
+            },
+            "ollama_ps": {
+              "observed_at": "2026-12-28T12:10:04.968952+09:00",
+              "error": null,
+              "loaded_entry_count": 1
+            },
+            "loaded_model": {
+              "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+              "id": "6995872bfe4c",
+              "context": 4096,
+              "processor": "100% GPU"
+            },
+            "host_memory": {
+              "observed_at": "2026-12-28T12:10:05.023986+09:00",
+              "value": {
+                "total_ram_mib": 20001.86328125,
+                "available_ram_mib": 11524.671875,
+                "free_swap_mib": 4093.26953125,
+                "total_swap_mib": 4096.0
+              },
+              "error": null
+            }
+          },
+          "cache": {
+            "status": "reuse_observed",
+            "hit_ratio": 0.03773584905660377
+          },
+          "metrics": {
+            "input_tokens": 53,
+            "cached_input_tokens": 2,
+            "uncached_input_tokens": 51,
+            "generated_tokens": 256,
+            "cache_hit_ratio": 0.03773584905660377,
+            "ttfc_seconds": null,
+            "end_to_end_seconds": 3.766262645999632,
+            "load_seconds": 0.001126377,
+            "prefill_seconds": 0.052231,
+            "decode_seconds": 3.662687,
+            "uncached_prefill_tokens_per_second": 976.4316210679482,
+            "server_decode_tokens_per_second": 69.8940422700602
+          },
+          "early_output_stop": false,
+          "thinking_behavior": "thinking_observed_despite_think_false"
+        }
+      ],
+      "installation": {
+        "observed_at": "2026-12-28T12:09:28.209178+09:00",
+        "value": {
+          "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+          "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+          "size_bytes": 5225376047,
+          "details": {
+            "format": "gguf",
+            "family": "qwen3",
+            "parameter_size": "8.2B",
+            "quantization_level": "Q4_K_M"
+          }
+        },
+        "error": null
+      },
+      "package_size_bytes": 5225376047,
+      "thinking_capabilities": {
+        "observed_at": "2026-12-28T12:09:28.211921+09:00",
+        "value": {
+          "capabilities": [
+            "tools",
+            "thinking",
+            "completion"
+          ],
+          "thinking_controls": null
+        },
+        "error": null
+      },
+      "thinking_policy": "request_false",
+      "prepare": {
+        "initial_snapshot": {
+          "captured_at": "2026-12-28T12:09:28.213046+09:00",
+          "requested_context": 4096,
+          "ollama_version": {
+            "observed_at": "2026-12-28T12:09:28.213059+09:00",
+            "value": "0.40.4",
+            "error": null
+          },
+          "installed_model": {
+            "observed_at": "2026-12-28T12:09:28.213517+09:00",
+            "value": {
+              "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+              "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+              "size_bytes": 5225376047,
+              "details": {
+                "format": "gguf",
+                "family": "qwen3",
+                "parameter_size": "8.2B",
+                "quantization_level": "Q4_K_M"
+              }
+            },
+            "error": null
+          },
+          "gpu_devices": {
+            "observed_at": "2026-12-28T12:09:28.215858+09:00",
+            "value": [
+              {
+                "index": 0,
+                "name": "NVIDIA GeForce RTX 5060 Ti",
+                "driver_version": "610.88",
+                "used_vram_mib": 3209,
+                "total_vram_mib": 16311,
+                "unavailable_vram_fields": {}
+              }
+            ],
+            "error": null
+          },
+          "ollama_ps": {
+            "observed_at": "2026-12-28T12:09:28.278298+09:00",
+            "error": null,
+            "loaded_entry_count": 0
+          },
+          "loaded_model": null,
+          "host_memory": {
+            "observed_at": "2026-12-28T12:09:28.291469+09:00",
+            "value": {
+              "total_ram_mib": 20001.86328125,
+              "available_ram_mib": 12594.84375,
+              "free_swap_mib": 4094.69140625,
+              "total_swap_mib": 4096.0
+            },
+            "error": null
+          }
+        },
+        "vram_baseline": {
+          "status": "verified",
+          "reason": null,
+          "samples": [
+            {
+              "elapsed_seconds": 0.05839495999953215,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:09:28.291607+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3209,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": null
+            },
+            {
+              "elapsed_seconds": 0.556496000000152,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:09:28.792106+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3229,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": null
+            },
+            {
+              "elapsed_seconds": 1.0566126449994044,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:09:29.292602+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3234,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": null
+            }
+          ],
+          "release_required": false,
+          "duration_seconds": 1.056630805000168
+        },
+        "final_snapshot": {
+          "captured_at": "2026-12-28T12:09:29.348240+09:00",
+          "requested_context": 4096,
+          "ollama_version": {
+            "observed_at": "2026-12-28T12:09:29.348268+09:00",
+            "value": "0.40.4",
+            "error": null
+          },
+          "installed_model": {
+            "observed_at": "2026-12-28T12:09:29.348904+09:00",
+            "value": {
+              "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+              "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+              "size_bytes": 5225376047,
+              "details": {
+                "format": "gguf",
+                "family": "qwen3",
+                "parameter_size": "8.2B",
+                "quantization_level": "Q4_K_M"
+              }
+            },
+            "error": null
+          },
+          "gpu_devices": {
+            "observed_at": "2026-12-28T12:09:29.365988+09:00",
+            "value": [
+              {
+                "index": 0,
+                "name": "NVIDIA GeForce RTX 5060 Ti",
+                "driver_version": "610.88",
+                "used_vram_mib": 3234,
+                "total_vram_mib": 16311,
+                "unavailable_vram_fields": {}
+              }
+            ],
+            "error": null
+          },
+          "ollama_ps": {
+            "observed_at": "2026-12-28T12:09:29.422086+09:00",
+            "error": null,
+            "loaded_entry_count": 0
+          },
+          "loaded_model": null,
+          "host_memory": {
+            "observed_at": "2026-12-28T12:09:29.434662+09:00",
+            "value": {
+              "total_ram_mib": 20001.86328125,
+              "available_ram_mib": 12565.16796875,
+              "free_swap_mib": 4094.69921875,
+              "total_swap_mib": 4096.0
+            },
+            "error": null
+          }
+        },
+        "status": "verified"
+      },
+      "unloaded_vram_mib": 3234,
+      "loaded_idle": {
+        "captured_at": "2026-12-28T12:09:52.551083+09:00",
+        "requested_context": 4096,
+        "ollama_version": {
+          "observed_at": "2026-12-28T12:09:52.564864+09:00",
+          "value": "0.40.4",
+          "error": null
+        },
+        "installed_model": {
+          "observed_at": "2026-12-28T12:09:52.565296+09:00",
+          "value": {
+            "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+            "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+            "size_bytes": 5225376047,
+            "details": {
+              "format": "gguf",
+              "family": "qwen3",
+              "parameter_size": "8.2B",
+              "quantization_level": "Q4_K_M"
+            }
+          },
+          "error": null
+        },
+        "gpu_devices": {
+          "observed_at": "2026-12-28T12:09:52.567371+09:00",
+          "value": [
+            {
+              "index": 0,
+              "name": "NVIDIA GeForce RTX 5060 Ti",
+              "driver_version": "610.88",
+              "used_vram_mib": 8572,
+              "total_vram_mib": 16311,
+              "unavailable_vram_fields": {}
+            }
+          ],
+          "error": null
+        },
+        "ollama_ps": {
+          "observed_at": "2026-12-28T12:09:52.551106+09:00",
+          "error": null,
+          "loaded_entry_count": 1
+        },
+        "loaded_model": {
+          "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+          "id": "6995872bfe4c",
+          "context": 4096,
+          "processor": "100% GPU"
+        },
+        "host_memory": {
+          "observed_at": "2026-12-28T12:09:52.619887+09:00",
+          "value": {
+            "total_ram_mib": 20001.86328125,
+            "available_ram_mib": 11622.21484375,
+            "free_swap_mib": 4093.24609375,
+            "total_swap_mib": 4096.0
+          },
+          "error": null
+        }
+      },
+      "loaded_idle_vram_mib": 8572,
+      "loaded_idle_free_vram_mib": 7739,
+      "incremental_vram_mib": 5338,
+      "cleanup": {
+        "initial_snapshot": {
+          "captured_at": "2026-12-28T12:10:05.024171+09:00",
+          "requested_context": 4096,
+          "ollama_version": {
+            "observed_at": "2026-12-28T12:10:05.024180+09:00",
+            "value": "0.40.4",
+            "error": null
+          },
+          "installed_model": {
+            "observed_at": "2026-12-28T12:10:05.024755+09:00",
+            "value": {
+              "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+              "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+              "size_bytes": 5225376047,
+              "details": {
+                "format": "gguf",
+                "family": "qwen3",
+                "parameter_size": "8.2B",
+                "quantization_level": "Q4_K_M"
+              }
+            },
+            "error": null
+          },
+          "gpu_devices": {
+            "observed_at": "2026-12-28T12:10:05.026925+09:00",
+            "value": [
+              {
+                "index": 0,
+                "name": "NVIDIA GeForce RTX 5060 Ti",
+                "driver_version": "610.88",
+                "used_vram_mib": 8731,
+                "total_vram_mib": 16311,
+                "unavailable_vram_fields": {}
+              }
+            ],
+            "error": null
+          },
+          "ollama_ps": {
+            "observed_at": "2026-12-28T12:10:05.062425+09:00",
+            "error": null,
+            "loaded_entry_count": 1
+          },
+          "loaded_model": {
+            "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+            "id": "6995872bfe4c",
+            "context": 4096,
+            "processor": "100% GPU"
+          },
+          "host_memory": {
+            "observed_at": "2026-12-28T12:10:05.074780+09:00",
+            "value": {
+              "total_ram_mib": 20001.86328125,
+              "available_ram_mib": 11527.46875,
+              "free_swap_mib": 4093.26953125,
+              "total_swap_mib": 4096.0
+            },
+            "error": null
+          }
+        },
+        "stop": {
+          "ollama_host": "127.0.0.1:11434",
+          "started_at": "2026-12-28T12:10:05.074896+09:00",
+          "error": null,
+          "finished_at": "2026-12-28T12:10:05.088502+09:00"
+        },
+        "immediate_post_stop_snapshot": {
+          "captured_at": "2026-12-28T12:10:05.088516+09:00",
+          "requested_context": 4096,
+          "ollama_version": {
+            "observed_at": "2026-12-28T12:10:05.088522+09:00",
+            "value": "0.40.4",
+            "error": null
+          },
+          "installed_model": {
+            "observed_at": "2026-12-28T12:10:05.088959+09:00",
+            "value": {
+              "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+              "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+              "size_bytes": 5225376047,
+              "details": {
+                "format": "gguf",
+                "family": "qwen3",
+                "parameter_size": "8.2B",
+                "quantization_level": "Q4_K_M"
+              }
+            },
+            "error": null
+          },
+          "gpu_devices": {
+            "observed_at": "2026-12-28T12:10:05.091037+09:00",
+            "value": [
+              {
+                "index": 0,
+                "name": "NVIDIA GeForce RTX 5060 Ti",
+                "driver_version": "610.88",
+                "used_vram_mib": 8731,
+                "total_vram_mib": 16311,
+                "unavailable_vram_fields": {}
+              }
+            ],
+            "error": null
+          },
+          "ollama_ps": {
+            "observed_at": "2026-12-28T12:10:05.129721+09:00",
+            "error": null,
+            "loaded_entry_count": 0
+          },
+          "loaded_model": null,
+          "host_memory": {
+            "observed_at": "2026-12-28T12:10:05.278051+09:00",
+            "value": {
+              "total_ram_mib": 20001.86328125,
+              "available_ram_mib": 12690.7578125,
+              "free_swap_mib": 4093.26953125,
+              "total_swap_mib": 4096.0
+            },
+            "error": null
+          }
+        },
+        "vram_baseline": {
+          "status": "verified",
+          "reason": null,
+          "samples": [
+            {
+              "elapsed_seconds": 0.06268427099985274,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:10:05.278204+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3216,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": 5515
+            },
+            {
+              "elapsed_seconds": 0.5364330290003636,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:10:05.778688+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3206,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": 5525
+            },
+            {
+              "elapsed_seconds": 1.0606356420003067,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:10:06.279206+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3139,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": 5592
+            },
+            {
+              "elapsed_seconds": 1.5597046259999843,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:10:06.779701+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3139,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": 5592
+            },
+            {
+              "elapsed_seconds": 2.060981747000369,
+              "gpu_devices": {
+                "observed_at": "2026-12-28T12:10:07.280206+09:00",
+                "value": [
+                  {
+                    "index": 0,
+                    "name": "NVIDIA GeForce RTX 5060 Ti",
+                    "driver_version": "610.88",
+                    "used_vram_mib": 3139,
+                    "total_vram_mib": 16311,
+                    "unavailable_vram_fields": {}
+                  }
+                ],
+                "error": null
+              },
+              "release_mib": 5592
+            }
+          ],
+          "release_required": true,
+          "duration_seconds": 2.0610040370002025
+        },
+        "final_snapshot": {
+          "captured_at": "2026-12-28T12:10:07.339211+09:00",
+          "requested_context": 4096,
+          "ollama_version": {
+            "observed_at": "2026-12-28T12:10:07.339238+09:00",
+            "value": "0.40.4",
+            "error": null
+          },
+          "installed_model": {
+            "observed_at": "2026-12-28T12:10:07.339902+09:00",
+            "value": {
+              "name": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+              "digest": "6995872bfe4c521a67b32da386cd21d5c6e819b6e0d62f79f64ec83be99f5763",
+              "size_bytes": 5225376047,
+              "details": {
+                "format": "gguf",
+                "family": "qwen3",
+                "parameter_size": "8.2B",
+                "quantization_level": "Q4_K_M"
+              }
+            },
+            "error": null
+          },
+          "gpu_devices": {
+            "observed_at": "2026-12-28T12:10:07.343480+09:00",
+            "value": [
+              {
+                "index": 0,
+                "name": "NVIDIA GeForce RTX 5060 Ti",
+                "driver_version": "610.88",
+                "used_vram_mib": 3139,
+                "total_vram_mib": 16311,
+                "unavailable_vram_fields": {}
+              }
+            ],
+            "error": null
+          },
+          "ollama_ps": {
+            "observed_at": "2026-12-28T12:10:07.399515+09:00",
+            "error": null,
+            "loaded_entry_count": 0
+          },
+          "loaded_model": null,
+          "host_memory": {
+            "observed_at": "2026-12-28T12:10:07.412129+09:00",
+            "value": {
+              "total_ram_mib": 20001.86328125,
+              "available_ram_mib": 12554.28515625,
+              "free_swap_mib": 4093.27734375,
+              "total_swap_mib": 4096.0
+            },
+            "error": null
+          }
+        },
+        "status": "verified"
+      }
+    }
+  ],
+  "finished_at": "2026-12-28T12:10:07.412278+09:00",
+  "publication": {
+    "sanitized": true,
+    "run": "20261228T120813+0900-xol52on7",
+    "source_sha256": "965a7c089131d125564dc0e2f3a123749cd34a3c2df3fabe239657a650b4c404",
+    "omissions": "Prompt and output bodies, reasoning, raw response objects, stream references, commands and show payload references removed. See adjacent config and summaries."
+  }
+}

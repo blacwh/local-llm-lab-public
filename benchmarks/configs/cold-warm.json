@@ -1,0 +1,22 @@
+{
+  "experiment": "controlled cold warm fresh and cached",
+  "trial_count": 5,
+  "concurrent_requests": 1,
+  "request_timeout_seconds": 300,
+  "prompts": {
+    "A": "Explain how a hash table works, including hash functions, collision resolution, time complexity, and practical programming applications. Provide a detailed technical explanation.",
+    "B": "Describe how a binary search tree works, including node insertion, search algorithms, balancing, time complexity, and practical programming applications. Provide a detailed technical explanation."
+  },
+  "request": {
+    "model": "qwen3.5:9b",
+    "stream": true,
+    "think": false,
+    "keep_alive": "5m",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 128,
+      "temperature": 0,
+      "seed": 42
+    }
+  }
+}

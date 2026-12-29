@@ -1,0 +1,101 @@
+[
+  {
+    "id": "A1",
+    "endpoint": "/api/generate",
+    "request": {
+      "model": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+      "stream": true,
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 4096,
+        "num_predict": 2048,
+        "temperature": 0,
+        "seed": 42
+      },
+      "think": false,
+      "prompt": "What is 17 multiplied by 23? Return the final answer in one sentence."
+    }
+  },
+  {
+    "id": "A2",
+    "endpoint": "/api/chat",
+    "request": {
+      "model": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+      "stream": true,
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 4096,
+        "num_predict": 2048,
+        "temperature": 0,
+        "seed": 42
+      },
+      "think": false,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is 17 multiplied by 23? Return the final answer in one sentence."
+        }
+      ]
+    }
+  },
+  {
+    "id": "A3",
+    "endpoint": "/api/generate",
+    "request": {
+      "model": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+      "stream": true,
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 4096,
+        "num_predict": 2048,
+        "temperature": 0,
+        "seed": 42
+      },
+      "prompt": "What is 17 multiplied by 23? Return the final answer in one sentence."
+    }
+  },
+  {
+    "id": "A4",
+    "endpoint": "/api/chat",
+    "request": {
+      "model": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+      "stream": true,
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 4096,
+        "num_predict": 2048,
+        "temperature": 0,
+        "seed": 42
+      },
+      "think": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "What is 17 multiplied by 23? Return the final answer in one sentence."
+        }
+      ]
+    }
+  },
+  {
+    "id": "B",
+    "endpoint": "/api/chat",
+    "request": {
+      "model": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+      "stream": true,
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 8192,
+        "num_predict": 4096,
+        "temperature": 0,
+        "seed": 42
+      },
+      "think": true,
+      "messages": [
+        {
+          "role": "user",
+          "content": "Review this Python function:\n\ndef unique_jobs(jobs, seen=set()):\n    result = []\n    for job in jobs:\n        if job[\"id\"] not in seen:\n            seen.add(job[\"id\"])\n            result.append(job)\n    return result\n\nThe intended behavior is to remove duplicate job IDs within each individual call while preserving order. Calls must be independent. Identify the bug, explain what can happen on consecutive calls, and provide a corrected implementation."
+        }
+      ]
+    }
+  }
+]

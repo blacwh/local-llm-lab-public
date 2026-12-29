@@ -1,0 +1,65 @@
+[
+  {
+    "model": "qwen3.5:9b",
+    "request_id": "model-1-prompt-3",
+    "parse_success": true,
+    "schema_valid": true,
+    "values_correct": true,
+    "duplicates": [],
+    "missing_keys": [],
+    "extra_keys": [],
+    "field_types_valid": {
+      "ticket_id": true,
+      "service": true,
+      "http_status": true,
+      "priority": true,
+      "status": true,
+      "team": true,
+      "assignee": true
+    },
+    "field_values_correct": {
+      "ticket_id": true,
+      "service": true,
+      "http_status": true,
+      "priority": true,
+      "status": true,
+      "team": true,
+      "assignee": true
+    }
+  },
+  {
+    "model": "qwen3.5:9b-q8_0",
+    "request_id": "model-2-prompt-3",
+    "parse_success": true,
+    "schema_valid": true,
+    "values_correct": true,
+    "duplicates": [],
+    "missing_keys": [],
+    "extra_keys": [],
+    "field_types_valid": {
+      "ticket_id": true,
+      "service": true,
+      "http_status": true,
+      "priority": true,
+      "status": true,
+      "team": true,
+      "assignee": true
+    },
+    "field_values_correct": {
+      "ticket_id": true,
+      "service": true,
+      "http_status": true,
+      "priority": true,
+      "status": true,
+      "team": true,
+      "assignee": true
+    }
+  },
+  {
+    "model": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+    "request_id": "model-3-prompt-3",
+    "parse_success": false,
+    "schema_valid": null,
+    "values_correct": null
+  }
+]

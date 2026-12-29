@@ -1,0 +1,672 @@
+{
+  "128": {
+    "planned": 1,
+    "successful": 1,
+    "failed": 0,
+    "precondition_failed": 0,
+    "precondition_interrupted": 0,
+    "artifact_failed": 0,
+    "not_reached": 0,
+    "metrics": {
+      "ttfc_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.5966433980011061,
+        "mean": 0.5966433980011061,
+        "sample_stddev": null,
+        "min": 0.5966433980011061,
+        "max": 0.5966433980011061
+      },
+      "end_to_end_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 2.6783853760007332,
+        "mean": 2.6783853760007332,
+        "sample_stddev": null,
+        "min": 2.6783853760007332,
+        "max": 2.6783853760007332
+      },
+      "load_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.000551383,
+        "mean": 0.000551383,
+        "sample_stddev": null,
+        "min": 0.000551383,
+        "max": 0.000551383
+      },
+      "prefill_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.099858,
+        "mean": 0.099858,
+        "sample_stddev": null,
+        "min": 0.099858,
+        "max": 0.099858
+      },
+      "decode_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 2.0799,
+        "mean": 2.0799,
+        "sample_stddev": null,
+        "min": 2.0799,
+        "max": 2.0799
+      },
+      "decode_tokens_per_second": {
+        "valid": 1,
+        "missing": 0,
+        "median": 61.541420260589454,
+        "mean": 61.541420260589454,
+        "sample_stddev": null,
+        "min": 61.541420260589454,
+        "max": 61.541420260589454
+      },
+      "cache_hit_ratio": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stddev": null,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "device_vram_delta_mib": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0,
+        "mean": 0,
+        "sample_stddev": null,
+        "min": 0,
+        "max": 0
+      },
+      "prompt_eval_count": {
+        "valid": 1,
+        "missing": 0,
+        "median": 150,
+        "mean": 150,
+        "sample_stddev": null,
+        "min": 150,
+        "max": 150
+      },
+      "prompt_eval_cached_count": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0,
+        "mean": 0,
+        "sample_stddev": null,
+        "min": 0,
+        "max": 0
+      },
+      "uncached_prompt_tokens": {
+        "valid": 1,
+        "missing": 0,
+        "median": 150,
+        "mean": 150,
+        "sample_stddev": null,
+        "min": 150,
+        "max": 150
+      },
+      "eval_count": {
+        "valid": 1,
+        "missing": 0,
+        "median": 128,
+        "mean": 128,
+        "sample_stddev": null,
+        "min": 128,
+        "max": 128
+      },
+      "uncached_prefill_tokens_per_second": {
+        "valid": 1,
+        "missing": 0,
+        "median": 1502.1330289010396,
+        "mean": 1502.1330289010396,
+        "sample_stddev": null,
+        "min": 1502.1330289010396,
+        "max": 1502.1330289010396
+      }
+    },
+    "validation_failed": 0,
+    "cache_contaminated": 0,
+    "cache_unknown": 0,
+    "early_output_stops": 0,
+    "output_count_unknown": 0,
+    "context_headroom_warnings": 0
+  },
+  "512": {
+    "planned": 1,
+    "successful": 1,
+    "failed": 0,
+    "precondition_failed": 0,
+    "precondition_interrupted": 0,
+    "artifact_failed": 0,
+    "not_reached": 0,
+    "metrics": {
+      "ttfc_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.67834843700075,
+        "mean": 0.67834843700075,
+        "sample_stddev": null,
+        "min": 0.67834843700075,
+        "max": 0.67834843700075
+      },
+      "end_to_end_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 3.084114879000481,
+        "mean": 3.084114879000481,
+        "sample_stddev": null,
+        "min": 3.084114879000481,
+        "max": 3.084114879000481
+      },
+      "load_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.001287964,
+        "mean": 0.001287964,
+        "sample_stddev": null,
+        "min": 0.001287964,
+        "max": 0.001287964
+      },
+      "prefill_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.263317,
+        "mean": 0.263317,
+        "sample_stddev": null,
+        "min": 0.263317,
+        "max": 0.263317
+      },
+      "decode_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 2.388256,
+        "mean": 2.388256,
+        "sample_stddev": null,
+        "min": 2.388256,
+        "max": 2.388256
+      },
+      "decode_tokens_per_second": {
+        "valid": 1,
+        "missing": 0,
+        "median": 53.59559444213685,
+        "mean": 53.59559444213685,
+        "sample_stddev": null,
+        "min": 53.59559444213685,
+        "max": 53.59559444213685
+      },
+      "cache_hit_ratio": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stddev": null,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "device_vram_delta_mib": {
+        "valid": 1,
+        "missing": 0,
+        "median": -1,
+        "mean": -1,
+        "sample_stddev": null,
+        "min": -1,
+        "max": -1
+      },
+      "prompt_eval_count": {
+        "valid": 1,
+        "missing": 0,
+        "median": 551,
+        "mean": 551,
+        "sample_stddev": null,
+        "min": 551,
+        "max": 551
+      },
+      "prompt_eval_cached_count": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0,
+        "mean": 0,
+        "sample_stddev": null,
+        "min": 0,
+        "max": 0
+      },
+      "uncached_prompt_tokens": {
+        "valid": 1,
+        "missing": 0,
+        "median": 551,
+        "mean": 551,
+        "sample_stddev": null,
+        "min": 551,
+        "max": 551
+      },
+      "eval_count": {
+        "valid": 1,
+        "missing": 0,
+        "median": 128,
+        "mean": 128,
+        "sample_stddev": null,
+        "min": 128,
+        "max": 128
+      },
+      "uncached_prefill_tokens_per_second": {
+        "valid": 1,
+        "missing": 0,
+        "median": 2092.5348534276177,
+        "mean": 2092.5348534276177,
+        "sample_stddev": null,
+        "min": 2092.5348534276177,
+        "max": 2092.5348534276177
+      }
+    },
+    "validation_failed": 0,
+    "cache_contaminated": 0,
+    "cache_unknown": 0,
+    "early_output_stops": 0,
+    "output_count_unknown": 0,
+    "context_headroom_warnings": 0
+  },
+  "1024": {
+    "planned": 1,
+    "successful": 1,
+    "failed": 0,
+    "precondition_failed": 0,
+    "precondition_interrupted": 0,
+    "artifact_failed": 0,
+    "not_reached": 0,
+    "metrics": {
+      "ttfc_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.818224337999709,
+        "mean": 0.818224337999709,
+        "sample_stddev": null,
+        "min": 0.818224337999709,
+        "max": 0.818224337999709
+      },
+      "end_to_end_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 2.9239092150000943,
+        "mean": 2.9239092150000943,
+        "sample_stddev": null,
+        "min": 2.9239092150000943,
+        "max": 2.9239092150000943
+      },
+      "load_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.0006288,
+        "mean": 0.0006288,
+        "sample_stddev": null,
+        "min": 0.0006288,
+        "max": 0.0006288
+      },
+      "prefill_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.48378,
+        "mean": 0.48378,
+        "sample_stddev": null,
+        "min": 0.48378,
+        "max": 0.48378
+      },
+      "decode_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 2.103099,
+        "mean": 2.103099,
+        "sample_stddev": null,
+        "min": 2.103099,
+        "max": 2.103099
+      },
+      "decode_tokens_per_second": {
+        "valid": 1,
+        "missing": 0,
+        "median": 60.8625651954568,
+        "mean": 60.8625651954568,
+        "sample_stddev": null,
+        "min": 60.8625651954568,
+        "max": 60.8625651954568
+      },
+      "cache_hit_ratio": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stddev": null,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "device_vram_delta_mib": {
+        "valid": 1,
+        "missing": 0,
+        "median": 52,
+        "mean": 52,
+        "sample_stddev": null,
+        "min": 52,
+        "max": 52
+      },
+      "prompt_eval_count": {
+        "valid": 1,
+        "missing": 0,
+        "median": 1110,
+        "mean": 1110,
+        "sample_stddev": null,
+        "min": 1110,
+        "max": 1110
+      },
+      "prompt_eval_cached_count": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0,
+        "mean": 0,
+        "sample_stddev": null,
+        "min": 0,
+        "max": 0
+      },
+      "uncached_prompt_tokens": {
+        "valid": 1,
+        "missing": 0,
+        "median": 1110,
+        "mean": 1110,
+        "sample_stddev": null,
+        "min": 1110,
+        "max": 1110
+      },
+      "eval_count": {
+        "valid": 1,
+        "missing": 0,
+        "median": 128,
+        "mean": 128,
+        "sample_stddev": null,
+        "min": 128,
+        "max": 128
+      },
+      "uncached_prefill_tokens_per_second": {
+        "valid": 1,
+        "missing": 0,
+        "median": 2294.431353094382,
+        "mean": 2294.431353094382,
+        "sample_stddev": null,
+        "min": 2294.431353094382,
+        "max": 2294.431353094382
+      }
+    },
+    "validation_failed": 0,
+    "cache_contaminated": 0,
+    "cache_unknown": 0,
+    "early_output_stops": 0,
+    "output_count_unknown": 0,
+    "context_headroom_warnings": 0
+  },
+  "2048": {
+    "planned": 1,
+    "successful": 1,
+    "failed": 0,
+    "precondition_failed": 0,
+    "precondition_interrupted": 0,
+    "artifact_failed": 0,
+    "not_reached": 0,
+    "metrics": {
+      "ttfc_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.9637041950009007,
+        "mean": 0.9637041950009007,
+        "sample_stddev": null,
+        "min": 0.9637041950009007,
+        "max": 0.9637041950009007
+      },
+      "end_to_end_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 3.1537647910008673,
+        "mean": 3.1537647910008673,
+        "sample_stddev": null,
+        "min": 3.1537647910008673,
+        "max": 3.1537647910008673
+      },
+      "load_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.001755007,
+        "mean": 0.001755007,
+        "sample_stddev": null,
+        "min": 0.001755007,
+        "max": 0.001755007
+      },
+      "prefill_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.753975,
+        "mean": 0.753975,
+        "sample_stddev": null,
+        "min": 0.753975,
+        "max": 0.753975
+      },
+      "decode_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 2.178286,
+        "mean": 2.178286,
+        "sample_stddev": null,
+        "min": 2.178286,
+        "max": 2.178286
+      },
+      "decode_tokens_per_second": {
+        "valid": 1,
+        "missing": 0,
+        "median": 58.76179711938653,
+        "mean": 58.76179711938653,
+        "sample_stddev": null,
+        "min": 58.76179711938653,
+        "max": 58.76179711938653
+      },
+      "cache_hit_ratio": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stddev": null,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "device_vram_delta_mib": {
+        "valid": 1,
+        "missing": 0,
+        "median": -43,
+        "mean": -43,
+        "sample_stddev": null,
+        "min": -43,
+        "max": -43
+      },
+      "prompt_eval_count": {
+        "valid": 1,
+        "missing": 0,
+        "median": 2171,
+        "mean": 2171,
+        "sample_stddev": null,
+        "min": 2171,
+        "max": 2171
+      },
+      "prompt_eval_cached_count": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0,
+        "mean": 0,
+        "sample_stddev": null,
+        "min": 0,
+        "max": 0
+      },
+      "uncached_prompt_tokens": {
+        "valid": 1,
+        "missing": 0,
+        "median": 2171,
+        "mean": 2171,
+        "sample_stddev": null,
+        "min": 2171,
+        "max": 2171
+      },
+      "eval_count": {
+        "valid": 1,
+        "missing": 0,
+        "median": 128,
+        "mean": 128,
+        "sample_stddev": null,
+        "min": 128,
+        "max": 128
+      },
+      "uncached_prefill_tokens_per_second": {
+        "valid": 1,
+        "missing": 0,
+        "median": 2879.4058158427006,
+        "mean": 2879.4058158427006,
+        "sample_stddev": null,
+        "min": 2879.4058158427006,
+        "max": 2879.4058158427006
+      }
+    },
+    "validation_failed": 0,
+    "cache_contaminated": 0,
+    "cache_unknown": 0,
+    "early_output_stops": 0,
+    "output_count_unknown": 0,
+    "context_headroom_warnings": 0
+  },
+  "3072": {
+    "planned": 1,
+    "successful": 1,
+    "failed": 0,
+    "precondition_failed": 0,
+    "precondition_interrupted": 0,
+    "artifact_failed": 0,
+    "not_reached": 0,
+    "metrics": {
+      "ttfc_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 1.4225916830000642,
+        "mean": 1.4225916830000642,
+        "sample_stddev": null,
+        "min": 1.4225916830000642,
+        "max": 1.4225916830000642
+      },
+      "end_to_end_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 3.548214235999694,
+        "mean": 3.548214235999694,
+        "sample_stddev": null,
+        "min": 3.548214235999694,
+        "max": 3.548214235999694
+      },
+      "load_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.000819989,
+        "mean": 0.000819989,
+        "sample_stddev": null,
+        "min": 0.000819989,
+        "max": 0.000819989
+      },
+      "prefill_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 1.118448,
+        "mean": 1.118448,
+        "sample_stddev": null,
+        "min": 1.118448,
+        "max": 1.118448
+      },
+      "decode_seconds": {
+        "valid": 1,
+        "missing": 0,
+        "median": 2.108592,
+        "mean": 2.108592,
+        "sample_stddev": null,
+        "min": 2.108592,
+        "max": 2.108592
+      },
+      "decode_tokens_per_second": {
+        "valid": 1,
+        "missing": 0,
+        "median": 60.70401481177962,
+        "mean": 60.70401481177962,
+        "sample_stddev": null,
+        "min": 60.70401481177962,
+        "max": 60.70401481177962
+      },
+      "cache_hit_ratio": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0.0,
+        "mean": 0.0,
+        "sample_stddev": null,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "device_vram_delta_mib": {
+        "valid": 1,
+        "missing": 0,
+        "median": -65,
+        "mean": -65,
+        "sample_stddev": null,
+        "min": -65,
+        "max": -65
+      },
+      "prompt_eval_count": {
+        "valid": 1,
+        "missing": 0,
+        "median": 3271,
+        "mean": 3271,
+        "sample_stddev": null,
+        "min": 3271,
+        "max": 3271
+      },
+      "prompt_eval_cached_count": {
+        "valid": 1,
+        "missing": 0,
+        "median": 0,
+        "mean": 0,
+        "sample_stddev": null,
+        "min": 0,
+        "max": 0
+      },
+      "uncached_prompt_tokens": {
+        "valid": 1,
+        "missing": 0,
+        "median": 3271,
+        "mean": 3271,
+        "sample_stddev": null,
+        "min": 3271,
+        "max": 3271
+      },
+      "eval_count": {
+        "valid": 1,
+        "missing": 0,
+        "median": 128,
+        "mean": 128,
+        "sample_stddev": null,
+        "min": 128,
+        "max": 128
+      },
+      "uncached_prefill_tokens_per_second": {
+        "valid": 1,
+        "missing": 0,
+        "median": 2924.588358153441,
+        "mean": 2924.588358153441,
+        "sample_stddev": null,
+        "min": 2924.588358153441,
+        "max": 2924.588358153441
+      }
+    },
+    "validation_failed": 0,
+    "cache_contaminated": 0,
+    "cache_unknown": 0,
+    "early_output_stops": 0,
+    "output_count_unknown": 0,
+    "context_headroom_warnings": 0
+  }
+}

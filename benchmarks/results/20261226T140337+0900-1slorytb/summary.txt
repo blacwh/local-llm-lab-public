@@ -1,0 +1,17 @@
+input length scaling (pilot)
+Status: completed
+Prompt targets are estimates; input truncation cannot be independently ruled out.
+00 warmup completed: input 151, cached 0, output 1/1, done length, cache flagged False
+01 calibration completed: input 2171, cached 0, output 128/128, done length, cache flagged False
+02 calibration completed: input 551, cached 0, output 128/128, done length, cache flagged False
+03 calibration completed: input 1110, cached 0, output 128/128, done length, cache flagged False
+04 calibration completed: input 3271, cached 0, output 128/128, done length, cache flagged False
+05 calibration completed: input 150, cached 0, output 128/128, done length, cache flagged False
+Level 128: planned=1, successful=1, failed=0, precondition_failed=0, precondition_interrupted=0, artifact_failed=0, not_reached=0, validation_failed=0, cache_contaminated=0, cache_unknown=0, early_output_stops=0, output_count_unknown=0, context_headroom_warnings=0
+Level 512: planned=1, successful=1, failed=0, precondition_failed=0, precondition_interrupted=0, artifact_failed=0, not_reached=0, validation_failed=0, cache_contaminated=0, cache_unknown=0, early_output_stops=0, output_count_unknown=0, context_headroom_warnings=0
+Level 1024: planned=1, successful=1, failed=0, precondition_failed=0, precondition_interrupted=0, artifact_failed=0, not_reached=0, validation_failed=0, cache_contaminated=0, cache_unknown=0, early_output_stops=0, output_count_unknown=0, context_headroom_warnings=0
+Level 2048: planned=1, successful=1, failed=0, precondition_failed=0, precondition_interrupted=0, artifact_failed=0, not_reached=0, validation_failed=0, cache_contaminated=0, cache_unknown=0, early_output_stops=0, output_count_unknown=0, context_headroom_warnings=0
+Level 3072: planned=1, successful=1, failed=0, precondition_failed=0, precondition_interrupted=0, artifact_failed=0, not_reached=0, validation_failed=0, cache_contaminated=0, cache_unknown=0, early_output_stops=0, output_count_unknown=0, context_headroom_warnings=0
+
+Manual cleanup when the model is no longer in use:
+OLLAMA_HOST=127.0.0.1:11434 ollama stop qwen3.5:9b

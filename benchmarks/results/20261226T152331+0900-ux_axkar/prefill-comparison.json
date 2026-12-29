@@ -1,0 +1,101 @@
+{
+  "baseline": {
+    "intercept_seconds": 0.07465285,
+    "seconds_per_input_token": 0.00032124029,
+    "configured_context": 4096,
+    "maximum_observed_input_tokens": 3271,
+    "source": "benchmarks/results/20261226T142021+0900-7dx19130/results.json"
+  },
+  "requests": [
+    {
+      "id": "1-512",
+      "level": 512,
+      "status": "completed",
+      "cache_contaminated": false,
+      "actual_input_tokens": 511,
+      "baseline_context": 4096,
+      "experiment_context": 32768,
+      "extrapolation": false,
+      "predicted_prefill_seconds": 0.23880663819000003,
+      "actual_prefill_seconds": 0.198505,
+      "signed_residual_seconds": -0.040301638190000044,
+      "absolute_error_seconds": 0.040301638190000044,
+      "relative_error": 0.2030258088713133
+    },
+    {
+      "id": "1-2048",
+      "level": 2048,
+      "status": "completed",
+      "cache_contaminated": false,
+      "actual_input_tokens": 2050,
+      "baseline_context": 4096,
+      "experiment_context": 32768,
+      "extrapolation": false,
+      "predicted_prefill_seconds": 0.7331954445000001,
+      "actual_prefill_seconds": 0.742905,
+      "signed_residual_seconds": 0.009709555499999967,
+      "absolute_error_seconds": 0.009709555499999967,
+      "relative_error": 0.013069713489611681
+    },
+    {
+      "id": "1-4096",
+      "level": 4096,
+      "status": "completed",
+      "cache_contaminated": false,
+      "actual_input_tokens": 4091,
+      "baseline_context": 4096,
+      "experiment_context": 32768,
+      "extrapolation": true,
+      "predicted_prefill_seconds": 1.3888468763900002,
+      "actual_prefill_seconds": 1.388916,
+      "signed_residual_seconds": 6.91236099998882e-05,
+      "absolute_error_seconds": 6.91236099998882e-05,
+      "relative_error": 4.9768027728018254e-05
+    },
+    {
+      "id": "1-8192",
+      "level": 8192,
+      "status": "completed",
+      "cache_contaminated": false,
+      "actual_input_tokens": 8190,
+      "baseline_context": 4096,
+      "experiment_context": 32768,
+      "extrapolation": true,
+      "predicted_prefill_seconds": 2.7056108251000004,
+      "actual_prefill_seconds": 2.764394,
+      "signed_residual_seconds": 0.0587831748999994,
+      "absolute_error_seconds": 0.0587831748999994,
+      "relative_error": 0.021264398237009416
+    },
+    {
+      "id": "1-16384",
+      "level": 16384,
+      "status": "completed",
+      "cache_contaminated": false,
+      "actual_input_tokens": 16391,
+      "baseline_context": 4096,
+      "experiment_context": 32768,
+      "extrapolation": true,
+      "predicted_prefill_seconds": 5.34010244339,
+      "actual_prefill_seconds": 11.224217,
+      "signed_residual_seconds": 5.884114556609999,
+      "absolute_error_seconds": 5.884114556609999,
+      "relative_error": 0.524233855832438
+    },
+    {
+      "id": "1-24576",
+      "level": 24576,
+      "status": "completed",
+      "cache_contaminated": false,
+      "actual_input_tokens": 24570,
+      "baseline_context": 4096,
+      "experiment_context": 32768,
+      "extrapolation": true,
+      "predicted_prefill_seconds": 7.9675267753,
+      "actual_prefill_seconds": 8.771742,
+      "signed_residual_seconds": 0.8042152247000001,
+      "absolute_error_seconds": 0.8042152247000001,
+      "relative_error": 0.09168249872146264
+    }
+  ]
+}

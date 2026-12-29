@@ -1,0 +1,25 @@
+{
+  "prompts": {
+    "code_understanding": "Review this Python function:\n\ndef unique_jobs(jobs, seen=set()):\n    result = []\n    for job in jobs:\n        if job[\"id\"] not in seen:\n            seen.add(job[\"id\"])\n            result.append(job)\n    return result\n\nThe intended behavior is to remove duplicate job IDs within each individual call while preserving order. Calls must be independent. Identify the bug, explain what can happen on consecutive calls, and provide a corrected implementation.",
+    "code_generation": "Implement a pure Python function named merge_intervals(intervals). The input is a list of valid inclusive integer intervals [start, end]. Merge overlapping intervals, including shared endpoints. Keep intervals that are merely adjacent separate. Sort the output by start. Do not mutate the input. Return a list of lists. Use no external libraries. Return Python code only, with no Markdown or surrounding text.",
+    "structured_output": "Extract information from this text:\n\n\"Ticket API-042 reports that the payments service returned HTTP 503 errors. Priority is high and the issue remains open. The assigned team is platform. No individual assignee has been specified.\"\n\nReturn a valid JSON object with exactly these fields: ticket_id (string), service (string), http_status (integer), priority (string), status (string), team (string), assignee (string or null). Return JSON only, with no Markdown or surrounding text."
+  },
+  "code_understanding": {
+    "mutable_default_argument": "Identifies the mutable default set.",
+    "persistence_across_calls": "Explains that IDs added during one call persist into later calls that omit seen.",
+    "correct_independent_implementation": "Creates per-call state and keeps the first job per ID in input order."
+  },
+  "code_generation": {
+    "tests_file": "task-2-tests.json",
+    "expected_case_count": 7
+  },
+  "structured_output": {
+    "ticket_id": "API-042",
+    "service": "payments",
+    "http_status": 503,
+    "priority": "high",
+    "status": "open",
+    "team": "platform",
+    "assignee": null
+  }
+}

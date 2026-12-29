@@ -1,0 +1,21 @@
+Context allocation scaling (formal)
+Status: completed
+2048-1: completed; idle free VRAM 5164 MiB; incremental VRAM 6314 MiB; sampled peak VRAM 11160.0 MiB
+2048-2: completed; idle free VRAM 5186 MiB; incremental VRAM 6325 MiB; sampled peak VRAM 11125.0 MiB
+2048-3: completed; idle free VRAM 5428 MiB; incremental VRAM 6320 MiB; sampled peak VRAM 10883.0 MiB
+4096-1: completed; idle free VRAM 5363 MiB; incremental VRAM 6391 MiB; sampled peak VRAM 10948.0 MiB
+4096-2: completed; idle free VRAM 5363 MiB; incremental VRAM 6391 MiB; sampled peak VRAM 10948.0 MiB
+4096-3: completed; idle free VRAM 5363 MiB; incremental VRAM 6391 MiB; sampled peak VRAM 10948.0 MiB
+8192-1: completed; idle free VRAM 5112 MiB; incremental VRAM 6635 MiB; sampled peak VRAM 11203.0 MiB
+8192-2: completed; idle free VRAM 5112 MiB; incremental VRAM 6635 MiB; sampled peak VRAM 11203.0 MiB
+8192-3: completed; idle free VRAM 5114 MiB; incremental VRAM 6633 MiB; sampled peak VRAM 11201.0 MiB
+16384-1: completed; idle free VRAM 4848 MiB; incremental VRAM 6907 MiB; sampled peak VRAM 11467.0 MiB
+16384-2: completed; idle free VRAM 4838 MiB; incremental VRAM 6917 MiB; sampled peak VRAM 11477.0 MiB
+16384-3: completed; idle free VRAM 4839 MiB; incremental VRAM 6906 MiB; sampled peak VRAM 11476.0 MiB
+32768-1: completed; idle free VRAM 4295 MiB; incremental VRAM 7451 MiB; sampled peak VRAM 12020.0 MiB
+32768-2: completed; idle free VRAM 4287 MiB; incremental VRAM 7464 MiB; sampled peak VRAM 12024.0 MiB
+32768-3: completed; idle free VRAM 4295 MiB; incremental VRAM 7450 MiB; sampled peak VRAM 12019.0 MiB
+
+Sampled VRAM maxima describe only sampled instants.
+Manual cleanup if the baseline is still loaded and no client needs it:
+OLLAMA_HOST=127.0.0.1:11434 ollama stop qwen3.5:9b

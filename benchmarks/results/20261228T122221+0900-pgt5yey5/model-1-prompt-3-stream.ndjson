@@ -1,0 +1,51 @@
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.382612862Z","response":"{","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.4350334Z","response":"\n  \"","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.44965571Z","response":"ticket","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.46471336Z","response":"_id","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.479312314Z","response":"\":","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.494200828Z","response":" \"","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.508810281Z","response":"API","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.523788725Z","response":"-","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.538323026Z","response":"0","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.55331774Z","response":"4","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.567829413Z","response":"2","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.582953244Z","response":"\",","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.627608863Z","response":"\n  \"","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.642773714Z","response":"service","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.657317928Z","response":"\":","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.672636776Z","response":" \"","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.688331543Z","response":"payments","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.7053144Z","response":"\",","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.751622009Z","response":"\n  \"","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.768407399Z","response":"http","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.782900728Z","response":"_status","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.798386969Z","response":"\":","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.830982355Z","response":" 5","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.846533304Z","response":"0","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.86177261Z","response":"3","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.877865177Z","response":",","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.924452428Z","response":"\n  \"","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.941255151Z","response":"priority","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.956222496Z","response":"\":","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.971638041Z","response":" \"","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:43.986684498Z","response":"high","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.002625691Z","response":"\",","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.049572951Z","response":"\n  \"","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.064539036Z","response":"status","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.080453779Z","response":"\":","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.095125618Z","response":" \"","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.11071746Z","response":"open","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.125361615Z","response":"\",","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.171146179Z","response":"\n  \"","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.186571678Z","response":"team","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.201468363Z","response":"\":","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.217121794Z","response":" \"","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.232925672Z","response":"platform","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.248920951Z","response":"\",","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.295290117Z","response":"\n  \"","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.311033547Z","response":"assign","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.326387673Z","response":"ee","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.341240524Z","response":"\":","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.357508151Z","response":" null","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.387956776Z","response":"\n}","done":false}
+{"model":"qwen3.5:9b","created_at":"2026-12-28T03:22:44.403000759Z","response":"","done":true,"done_reason":"stop","context":[248045,846,198,28014,1928,494,411,1414,25,271,1,32930,5165,12,15,19,17,6473,421,279,13767,2393,5743,9830,220,20,15,18,5787,13,30871,369,1496,321,279,4125,8198,1724,13,561,12244,2015,369,5171,13,2233,3714,9501,2059,682,978,5024,1149,271,5423,264,2610,4566,1576,440,6681,1439,4881,25,11390,816,318,889,681,2393,318,889,681,1696,4620,318,11326,681,10304,318,889,681,2552,318,889,681,2015,318,889,681,9501,2059,318,889,466,819,553,3301,4566,1132,11,440,874,70703,466,14170,1414,13,248046,198,248045,74455,198,248068,271,248069,271,90,198,220,328,25686,816,763,328,6862,12,15,19,17,487,198,220,328,7686,763,328,60917,487,198,220,328,1211,4620,763,220,20,15,18,11,198,220,328,22845,763,328,11553,487,198,220,328,2738,763,328,2428,487,198,220,328,8923,763,328,15273,487,198,220,328,6766,2059,763,819,198,92],"total_duration":1163241327,"load_duration":609049,"prompt_eval_count":117,"prompt_eval_cached_count":0,"prompt_eval_duration":77788000,"eval_count":67,"eval_duration":1020203000}

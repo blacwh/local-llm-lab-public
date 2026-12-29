@@ -1,0 +1,14 @@
+Chapter 03.4 quality evaluation (completed)
+qwen3.5:9b code_understanding: completed, pending_manual_review, tokens=386, stop=stop, thinking=no_thinking_observed, latency=5.9199868779996905 s
+qwen3.5:9b code_generation: completed, pending_approval, tokens=180, stop=stop, thinking=no_thinking_observed, latency=2.8295508119999795 s
+qwen3.5:9b structured_output: completed, validated, tokens=67, stop=stop, thinking=no_thinking_observed, latency=1.1647666529997878 s
+  JSON parse=True, schema=True, values=True
+qwen3.5:9b-q8_0 code_understanding: completed, pending_manual_review, tokens=478, stop=stop, thinking=no_thinking_observed, latency=11.326360259000467 s
+qwen3.5:9b-q8_0 code_generation: completed, pending_approval, tokens=156, stop=stop, thinking=no_thinking_observed, latency=3.8234557509995284 s
+qwen3.5:9b-q8_0 structured_output: completed, validated, tokens=67, stop=stop, thinking=no_thinking_observed, latency=1.703612243999487 s
+  JSON parse=True, schema=True, values=True
+deepseek-r1:8b-0528-qwen3-q4_K_M code_understanding: completed, pending_manual_review, tokens=2048, stop=length, thinking=thinking_observed_despite_think_false, latency=29.873802467000132 s
+  Output budget exhausted without a visible answer.
+deepseek-r1:8b-0528-qwen3-q4_K_M code_generation: completed, pending_approval, tokens=1886, stop=stop, thinking=thinking_observed_despite_think_false, latency=28.46210159199927 s
+deepseek-r1:8b-0528-qwen3-q4_K_M structured_output: completed, validated, tokens=622, stop=stop, thinking=thinking_observed_despite_think_false, latency=9.607827904999795 s
+  JSON parse=False, schema=None, values=None

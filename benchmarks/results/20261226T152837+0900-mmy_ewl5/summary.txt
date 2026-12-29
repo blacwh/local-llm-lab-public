@@ -1,0 +1,14 @@
+Long context utilization (formal)
+Status: failed
+Stop reason: Host RAM guard stopped the sweep (available MiB: 3979.65625)
+resident-sweep: failed; idle free VRAM 4320 MiB; incremental VRAM 7467 MiB; sampled peak VRAM 12258.0 MiB
+Input target 512: 2/3 completed, cache flagged 0, early stops 0, suspected truncation 0
+Input target 2048: 2/3 completed, cache flagged 0, early stops 0, suspected truncation 0
+Input target 4096: 2/3 completed, cache flagged 0, early stops 0, suspected truncation 0
+Input target 8192: 2/3 completed, cache flagged 0, early stops 0, suspected truncation 0
+Input target 16384: 2/3 completed, cache flagged 0, early stops 0, suspected truncation 0
+Input target 24576: 2/3 completed, cache flagged 0, early stops 0, suspected truncation 0
+
+Sampled VRAM maxima describe only sampled instants.
+Manual cleanup if the baseline is still loaded and no client needs it:
+OLLAMA_HOST=127.0.0.1:11434 ollama stop qwen3.5:9b

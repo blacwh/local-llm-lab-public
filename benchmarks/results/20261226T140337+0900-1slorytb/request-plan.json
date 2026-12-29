@@ -1,0 +1,134 @@
+[
+  {
+    "id": "00",
+    "kind": "warmup",
+    "block": 0,
+    "level": null,
+    "target_input_tokens": 128,
+    "synthetic_record_count": 4,
+    "output_token_cap": 1,
+    "request": {
+      "model": "qwen3.5:9b",
+      "stream": true,
+      "think": false,
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 4096,
+        "num_predict": 1,
+        "temperature": 0,
+        "seed": 42
+      },
+      "prompt": "Slate control zone. Review these synthetic telemetry records.\nValve bronze: retry budget 87; latency 74 ms; status ready.\nValve copper: retry budget 39; latency 54 ms; status active.\nValve copper: retry budget 37; latency 31 ms; status ready.\nValve silver: retry budget 23; latency 98 ms; status active.\nWrite a detailed engineering report that continues through twelve numbered sections. In each section, develop a separate finding, cite a record, explain a possible failure mode, and propose tests and remediation steps. Write a full paragraph for each item."
+    }
+  },
+  {
+    "id": "01",
+    "kind": "calibration",
+    "block": 1,
+    "level": 2048,
+    "target_input_tokens": 2048,
+    "synthetic_record_count": 105,
+    "output_token_cap": 128,
+    "request": {
+      "model": "qwen3.5:9b",
+      "stream": true,
+      "think": false,
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 4096,
+        "num_predict": 128,
+        "temperature": 0,
+        "seed": 42
+      },
+      "prompt": "Pearl control zone. Review these synthetic telemetry records.\nValve bronze: retry budget 34; latency 15 ms; status delayed.\nValve steel: retry budget 61; latency 15 ms; status delayed.\nValve silver: retry budget 17; latency 10 ms; status ready.\nValve copper: retry budget 89; latency 18 ms; status paused.\nValve bronze: retry budget 89; latency 81 ms; status active.\nValve silver: retry budget 48; latency 92 ms; status active.\nValve silver: retry budget 22; latency 81 ms; status active.\nValve silver: retry budget 56; latency 24 ms; status delayed.\nValve silver: retry budget 25; latency 83 ms; status paused.\nValve copper: retry budget 55; latency 18 ms; status paused.\nValve bronze: retry budget 70; latency 30 ms; status active.\nValve iron: retry budget 50; latency 94 ms; status paused.\nValve iron: retry budget 60; latency 62 ms; status ready.\nValve iron: retry budget 75; latency 66 ms; status active.\nValve iron: retry budget 53; latency 71 ms; status paused.\nValve steel: retry budget 11; latency 38 ms; status ready.\nValve steel: retry budget 92; latency 98 ms; status stable.\nValve steel: retry budget 35; latency 66 ms; status active.\nValve bronze: retry budget 97; latency 47 ms; status delayed.\nValve bronze: retry budget 11; latency 19 ms; status delayed.\nValve silver: retry budget 72; latency 57 ms; status ready.\nValve silver: retry budget 89; latency 84 ms; status active.\nValve iron: retry budget 17; latency 49 ms; status delayed.\nValve silver: retry budget 59; latency 38 ms; status ready.\nValve silver: retry budget 82; latency 60 ms; status paused.\nValve silver: retry budget 17; latency 65 ms; status delayed.\nValve steel: retry budget 72; latency 70 ms; status ready.\nValve bronze: retry budget 20; latency 89 ms; status ready.\nValve silver: retry budget 66; latency 75 ms; status paused.\nValve bronze: retry budget 80; latency 10 ms; status ready.\nValve silver: retry budget 56; latency 32 ms; status active.\nValve copper: retry budget 83; latency 69 ms; status paused.\nValve silver: retry budget 95; latency 76 ms; status delayed.\nValve iron: retry budget 67; latency 91 ms; status delayed.\nValve bronze: retry budget 20; latency 88 ms; status ready.\nValve steel: retry budget 32; latency 43 ms; status active.\nValve steel: retry budget 25; latency 30 ms; status stable.\nValve steel: retry budget 56; latency 91 ms; status ready.\nValve steel: retry budget 78; latency 14 ms; status stable.\nValve steel: retry budget 67; latency 32 ms; status paused.\nValve steel: retry budget 80; latency 97 ms; status active.\nValve silver: retry budget 77; latency 40 ms; status active.\nValve copper: retry budget 64; latency 74 ms; status stable.\nValve iron: retry budget 88; latency 89 ms; status active.\nValve silver: retry budget 67; latency 43 ms; status stable.\nValve silver: retry budget 56; latency 64 ms; status active.\nValve iron: retry budget 16; latency 46 ms; status delayed.\nValve iron: retry budget 27; latency 81 ms; status ready.\nValve iron: retry budget 49; latency 47 ms; status ready.\nValve steel: retry budget 36; latency 21 ms; status ready.\nValve iron: retry budget 17; latency 14 ms; status stable.\nValve steel: retry budget 25; latency 42 ms; status stable.\nValve steel: retry budget 36; latency 17 ms; status ready.\nValve steel: retry budget 18; latency 48 ms; status active.\nValve silver: retry budget 28; latency 73 ms; status paused.\nValve iron: retry budget 21; latency 24 ms; status ready.\nValve iron: retry budget 51; latency 36 ms; status paused.\nValve iron: retry budget 11; latency 59 ms; status delayed.\nValve steel: retry budget 49; latency 66 ms; status ready.\nValve copper: retry budget 56; latency 68 ms; status stable.\nValve copper: retry budget 40; latency 72 ms; status active.\nValve copper: retry budget 83; latency 40 ms; status delayed.\nValve bronze: retry budget 81; latency 32 ms; status ready.\nValve copper: retry budget 74; latency 95 ms; status stable.\nValve copper: retry budget 22; latency 53 ms; status paused.\nValve steel: retry budget 45; latency 87 ms; status stable.\nValve silver: retry budget 52; latency 85 ms; status ready.\nValve iron: retry budget 63; latency 22 ms; status ready.\nValve bronze: retry budget 31; latency 81 ms; status active.\nValve copper: retry budget 97; latency 37 ms; status ready.\nValve silver: retry budget 45; latency 74 ms; status stable.\nValve silver: retry budget 60; latency 66 ms; status paused.\nValve copper: retry budget 12; latency 77 ms; status stable.\nValve steel: retry budget 38; latency 74 ms; status ready.\nValve silver: retry budget 43; latency 95 ms; status delayed.\nValve silver: retry budget 71; latency 87 ms; status paused.\nValve iron: retry budget 38; latency 54 ms; status stable.\nValve silver: retry budget 77; latency 48 ms; status active.\nValve bronze: retry budget 30; latency 83 ms; status stable.\nValve iron: retry budget 85; latency 47 ms; status paused.\nValve copper: retry budget 27; latency 26 ms; status delayed.\nValve silver: retry budget 20; latency 62 ms; status active.\nValve bronze: retry budget 93; latency 61 ms; status ready.\nValve silver: retry budget 57; latency 65 ms; status stable.\nValve steel: retry budget 77; latency 80 ms; status paused.\nValve bronze: retry budget 67; latency 13 ms; status paused.\nValve copper: retry budget 11; latency 21 ms; status ready.\nValve silver: retry budget 12; latency 71 ms; status active.\nValve silver: retry budget 64; latency 40 ms; status delayed.\nValve copper: retry budget 46; latency 84 ms; status active.\nValve bronze: retry budget 94; latency 95 ms; status active.\nValve silver: retry budget 19; latency 45 ms; status delayed.\nValve steel: retry budget 94; latency 23 ms; status delayed.\nValve steel: retry budget 38; latency 82 ms; status active.\nValve iron: retry budget 93; latency 25 ms; status delayed.\nValve iron: retry budget 54; latency 99 ms; status active.\nValve iron: retry budget 26; latency 36 ms; status active.\nValve iron: retry budget 95; latency 83 ms; status delayed.\nValve copper: retry budget 64; latency 11 ms; status delayed.\nValve copper: retry budget 22; latency 47 ms; status ready.\nValve silver: retry budget 92; latency 76 ms; status ready.\nValve bronze: retry budget 90; latency 54 ms; status active.\nValve steel: retry budget 51; latency 99 ms; status delayed.\nValve copper: retry budget 12; latency 94 ms; status paused.\nValve silver: retry budget 96; latency 21 ms; status stable.\nWrite a detailed engineering report that continues through twelve numbered sections. In each section, develop a separate finding, cite a record, explain a possible failure mode, and propose tests and remediation steps. Write a full paragraph for each item."
+    }
+  },
+  {
+    "id": "02",
+    "kind": "calibration",
+    "block": 1,
+    "level": 512,
+    "target_input_tokens": 512,
+    "synthetic_record_count": 24,
+    "output_token_cap": 128,
+    "request": {
+      "model": "qwen3.5:9b",
+      "stream": true,
+      "think": false,
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 4096,
+        "num_predict": 128,
+        "temperature": 0,
+        "seed": 42
+      },
+      "prompt": "Olive control zone. Review these synthetic telemetry records.\nValve copper: retry budget 95; latency 42 ms; status delayed.\nValve bronze: retry budget 27; latency 42 ms; status active.\nValve silver: retry budget 24; latency 74 ms; status active.\nValve copper: retry budget 69; latency 48 ms; status delayed.\nValve iron: retry budget 95; latency 68 ms; status delayed.\nValve silver: retry budget 96; latency 95 ms; status stable.\nValve steel: retry budget 85; latency 95 ms; status paused.\nValve iron: retry budget 92; latency 40 ms; status delayed.\nValve steel: retry budget 90; latency 34 ms; status paused.\nValve iron: retry budget 28; latency 69 ms; status paused.\nValve bronze: retry budget 34; latency 88 ms; status stable.\nValve silver: retry budget 79; latency 64 ms; status delayed.\nValve bronze: retry budget 30; latency 52 ms; status stable.\nValve iron: retry budget 76; latency 92 ms; status paused.\nValve steel: retry budget 70; latency 23 ms; status active.\nValve bronze: retry budget 67; latency 51 ms; status active.\nValve iron: retry budget 63; latency 86 ms; status delayed.\nValve copper: retry budget 63; latency 90 ms; status active.\nValve bronze: retry budget 20; latency 79 ms; status stable.\nValve copper: retry budget 29; latency 68 ms; status delayed.\nValve iron: retry budget 73; latency 49 ms; status ready.\nValve copper: retry budget 91; latency 60 ms; status delayed.\nValve bronze: retry budget 31; latency 63 ms; status ready.\nValve bronze: retry budget 75; latency 17 ms; status delayed.\nWrite a detailed engineering report that continues through twelve numbered sections. In each section, develop a separate finding, cite a record, explain a possible failure mode, and propose tests and remediation steps. Write a full paragraph for each item."
+    }
+  },
+  {
+    "id": "03",
+    "kind": "calibration",
+    "block": 1,
+    "level": 1024,
+    "target_input_tokens": 1024,
+    "synthetic_record_count": 52,
+    "output_token_cap": 128,
+    "request": {
+      "model": "qwen3.5:9b",
+      "stream": true,
+      "think": false,
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 4096,
+        "num_predict": 128,
+        "temperature": 0,
+        "seed": 42
+      },
+      "prompt": "Nova control zone. Review these synthetic telemetry records.\nValve silver: retry budget 26; latency 97 ms; status delayed.\nValve bronze: retry budget 13; latency 79 ms; status delayed.\nValve steel: retry budget 27; latency 50 ms; status ready.\nValve bronze: retry budget 24; latency 71 ms; status stable.\nValve bronze: retry budget 90; latency 38 ms; status paused.\nValve steel: retry budget 29; latency 18 ms; status stable.\nValve steel: retry budget 81; latency 77 ms; status active.\nValve iron: retry budget 56; latency 21 ms; status stable.\nValve bronze: retry budget 88; latency 18 ms; status ready.\nValve iron: retry budget 39; latency 99 ms; status stable.\nValve copper: retry budget 34; latency 23 ms; status stable.\nValve bronze: retry budget 13; latency 67 ms; status delayed.\nValve steel: retry budget 86; latency 98 ms; status paused.\nValve bronze: retry budget 89; latency 41 ms; status ready.\nValve bronze: retry budget 66; latency 43 ms; status delayed.\nValve copper: retry budget 55; latency 89 ms; status active.\nValve silver: retry budget 21; latency 68 ms; status stable.\nValve iron: retry budget 79; latency 54 ms; status paused.\nValve copper: retry budget 89; latency 82 ms; status paused.\nValve copper: retry budget 38; latency 45 ms; status active.\nValve iron: retry budget 75; latency 20 ms; status paused.\nValve copper: retry budget 81; latency 65 ms; status paused.\nValve copper: retry budget 63; latency 48 ms; status stable.\nValve silver: retry budget 79; latency 49 ms; status stable.\nValve bronze: retry budget 90; latency 77 ms; status delayed.\nValve bronze: retry budget 73; latency 81 ms; status stable.\nValve bronze: retry budget 11; latency 31 ms; status paused.\nValve bronze: retry budget 32; latency 89 ms; status delayed.\nValve iron: retry budget 69; latency 32 ms; status delayed.\nValve copper: retry budget 57; latency 59 ms; status stable.\nValve steel: retry budget 83; latency 61 ms; status paused.\nValve copper: retry budget 68; latency 85 ms; status active.\nValve iron: retry budget 45; latency 81 ms; status delayed.\nValve silver: retry budget 10; latency 46 ms; status paused.\nValve silver: retry budget 65; latency 98 ms; status paused.\nValve bronze: retry budget 42; latency 91 ms; status paused.\nValve silver: retry budget 61; latency 47 ms; status delayed.\nValve steel: retry budget 20; latency 80 ms; status delayed.\nValve iron: retry budget 20; latency 59 ms; status active.\nValve iron: retry budget 91; latency 81 ms; status active.\nValve iron: retry budget 81; latency 38 ms; status stable.\nValve silver: retry budget 51; latency 48 ms; status active.\nValve silver: retry budget 55; latency 46 ms; status stable.\nValve iron: retry budget 26; latency 12 ms; status stable.\nValve iron: retry budget 22; latency 21 ms; status active.\nValve steel: retry budget 70; latency 34 ms; status delayed.\nValve steel: retry budget 87; latency 55 ms; status active.\nValve copper: retry budget 26; latency 96 ms; status stable.\nValve silver: retry budget 64; latency 74 ms; status stable.\nValve iron: retry budget 31; latency 11 ms; status paused.\nValve bronze: retry budget 13; latency 87 ms; status ready.\nValve bronze: retry budget 39; latency 51 ms; status paused.\nWrite a detailed engineering report that continues through twelve numbered sections. In each section, develop a separate finding, cite a record, explain a possible failure mode, and propose tests and remediation steps. Write a full paragraph for each item."
+    }
+  },
+  {
+    "id": "04",
+    "kind": "calibration",
+    "block": 1,
+    "level": 3072,
+    "target_input_tokens": 3072,
+    "synthetic_record_count": 160,
+    "output_token_cap": 128,
+    "request": {
+      "model": "qwen3.5:9b",
+      "stream": true,
+      "think": false,
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 4096,
+        "num_predict": 128,
+        "temperature": 0,
+        "seed": 42
+      },
+      "prompt": "Moss control zone. Review these synthetic telemetry records.\nValve silver: retry budget 98; latency 55 ms; status active.\nValve bronze: retry budget 33; latency 31 ms; status delayed.\nValve bronze: retry budget 49; latency 75 ms; status ready.\nValve bronze: retry budget 48; latency 21 ms; status paused.\nValve iron: retry budget 51; latency 56 ms; status stable.\nValve copper: retry budget 68; latency 20 ms; status delayed.\nValve silver: retry budget 41; latency 62 ms; status ready.\nValve bronze: retry budget 72; latency 12 ms; status active.\nValve silver: retry budget 85; latency 30 ms; status active.\nValve copper: retry budget 75; latency 69 ms; status stable.\nValve iron: retry budget 83; latency 71 ms; status delayed.\nValve bronze: retry budget 69; latency 50 ms; status active.\nValve iron: retry budget 89; latency 56 ms; status active.\nValve silver: retry budget 30; latency 73 ms; status delayed.\nValve copper: retry budget 34; latency 96 ms; status stable.\nValve iron: retry budget 17; latency 44 ms; status paused.\nValve copper: retry budget 52; latency 62 ms; status active.\nValve iron: retry budget 87; latency 75 ms; status ready.\nValve bronze: retry budget 75; latency 51 ms; status paused.\nValve iron: retry budget 37; latency 87 ms; status active.\nValve steel: retry budget 62; latency 23 ms; status ready.\nValve bronze: retry budget 19; latency 93 ms; status paused.\nValve steel: retry budget 92; latency 91 ms; status stable.\nValve iron: retry budget 92; latency 52 ms; status stable.\nValve bronze: retry budget 74; latency 97 ms; status stable.\nValve bronze: retry budget 30; latency 87 ms; status stable.\nValve iron: retry budget 93; latency 58 ms; status ready.\nValve steel: retry budget 15; latency 85 ms; status paused.\nValve copper: retry budget 69; latency 31 ms; status delayed.\nValve bronze: retry budget 14; latency 16 ms; status stable.\nValve steel: retry budget 76; latency 59 ms; status delayed.\nValve bronze: retry budget 87; latency 42 ms; status stable.\nValve bronze: retry budget 17; latency 24 ms; status stable.\nValve steel: retry budget 37; latency 35 ms; status ready.\nValve steel: retry budget 46; latency 68 ms; status delayed.\nValve iron: retry budget 34; latency 30 ms; status ready.\nValve steel: retry budget 24; latency 48 ms; status ready.\nValve copper: retry budget 88; latency 21 ms; status paused.\nValve bronze: retry budget 25; latency 19 ms; status ready.\nValve bronze: retry budget 11; latency 33 ms; status delayed.\nValve silver: retry budget 34; latency 10 ms; status active.\nValve bronze: retry budget 40; latency 56 ms; status active.\nValve copper: retry budget 90; latency 93 ms; status ready.\nValve copper: retry budget 29; latency 89 ms; status stable.\nValve bronze: retry budget 97; latency 39 ms; status delayed.\nValve iron: retry budget 96; latency 28 ms; status stable.\nValve steel: retry budget 86; latency 13 ms; status ready.\nValve bronze: retry budget 21; latency 42 ms; status paused.\nValve copper: retry budget 13; latency 93 ms; status ready.\nValve iron: retry budget 73; latency 14 ms; status active.\nValve silver: retry budget 64; latency 88 ms; status stable.\nValve steel: retry budget 59; latency 50 ms; status delayed.\nValve bronze: retry budget 53; latency 79 ms; status ready.\nValve copper: retry budget 94; latency 38 ms; status paused.\nValve silver: retry budget 93; latency 33 ms; status paused.\nValve steel: retry budget 71; latency 96 ms; status paused.\nValve steel: retry budget 85; latency 54 ms; status stable.\nValve bronze: retry budget 94; latency 75 ms; status active.\nValve bronze: retry budget 35; latency 80 ms; status paused.\nValve iron: retry budget 33; latency 51 ms; status paused.\nValve silver: retry budget 62; latency 41 ms; status paused.\nValve silver: retry budget 53; latency 21 ms; status paused.\nValve iron: retry budget 42; latency 86 ms; status ready.\nValve bronze: retry budget 94; latency 41 ms; status paused.\nValve copper: retry budget 87; latency 57 ms; status ready.\nValve copper: retry budget 31; latency 19 ms; status ready.\nValve bronze: retry budget 10; latency 37 ms; status paused.\nValve silver: retry budget 48; latency 31 ms; status paused.\nValve steel: retry budget 86; latency 36 ms; status delayed.\nValve silver: retry budget 74; latency 35 ms; status delayed.\nValve copper: retry budget 49; latency 59 ms; status ready.\nValve copper: retry budget 65; latency 98 ms; status paused.\nValve silver: retry budget 81; latency 81 ms; status paused.\nValve iron: retry budget 50; latency 80 ms; status delayed.\nValve iron: retry budget 21; latency 83 ms; status stable.\nValve silver: retry budget 25; latency 53 ms; status active.\nValve copper: retry budget 88; latency 91 ms; status paused.\nValve silver: retry budget 37; latency 65 ms; status ready.\nValve steel: retry budget 47; latency 91 ms; status active.\nValve bronze: retry budget 79; latency 33 ms; status paused.\nValve steel: retry budget 86; latency 14 ms; status stable.\nValve bronze: retry budget 65; latency 48 ms; status ready.\nValve copper: retry budget 84; latency 37 ms; status paused.\nValve silver: retry budget 44; latency 10 ms; status paused.\nValve silver: retry budget 44; latency 43 ms; status paused.\nValve silver: retry budget 20; latency 30 ms; status paused.\nValve copper: retry budget 79; latency 59 ms; status stable.\nValve iron: retry budget 88; latency 62 ms; status ready.\nValve iron: retry budget 71; latency 11 ms; status paused.\nValve iron: retry budget 86; latency 95 ms; status delayed.\nValve steel: retry budget 75; latency 74 ms; status paused.\nValve bronze: retry budget 57; latency 59 ms; status stable.\nValve copper: retry budget 97; latency 98 ms; status active.\nValve iron: retry budget 70; latency 18 ms; status paused.\nValve iron: retry budget 99; latency 20 ms; status delayed.\nValve iron: retry budget 61; latency 60 ms; status paused.\nValve steel: retry budget 47; latency 26 ms; status stable.\nValve iron: retry budget 30; latency 34 ms; status delayed.\nValve iron: retry budget 34; latency 61 ms; status ready.\nValve copper: retry budget 92; latency 90 ms; status active.\nValve iron: retry budget 54; latency 56 ms; status paused.\nValve bronze: retry budget 24; latency 63 ms; status delayed.\nValve bronze: retry budget 88; latency 29 ms; status ready.\nValve steel: retry budget 42; latency 29 ms; status delayed.\nValve iron: retry budget 97; latency 34 ms; status ready.\nValve iron: retry budget 33; latency 88 ms; status ready.\nValve copper: retry budget 77; latency 81 ms; status ready.\nValve iron: retry budget 30; latency 77 ms; status delayed.\nValve silver: retry budget 25; latency 66 ms; status ready.\nValve silver: retry budget 78; latency 84 ms; status active.\nValve iron: retry budget 38; latency 74 ms; status ready.\nValve silver: retry budget 12; latency 13 ms; status ready.\nValve bronze: retry budget 60; latency 94 ms; status delayed.\nValve steel: retry budget 15; latency 10 ms; status stable.\nValve steel: retry budget 19; latency 19 ms; status paused.\nValve copper: retry budget 29; latency 18 ms; status delayed.\nValve silver: retry budget 47; latency 11 ms; status active.\nValve steel: retry budget 11; latency 77 ms; status stable.\nValve silver: retry budget 66; latency 66 ms; status active.\nValve bronze: retry budget 66; latency 81 ms; status active.\nValve bronze: retry budget 74; latency 66 ms; status paused.\nValve silver: retry budget 36; latency 17 ms; status active.\nValve iron: retry budget 65; latency 37 ms; status ready.\nValve copper: retry budget 56; latency 49 ms; status paused.\nValve copper: retry budget 23; latency 49 ms; status paused.\nValve iron: retry budget 70; latency 99 ms; status active.\nValve silver: retry budget 56; latency 49 ms; status stable.\nValve bronze: retry budget 25; latency 94 ms; status ready.\nValve steel: retry budget 33; latency 41 ms; status active.\nValve silver: retry budget 97; latency 76 ms; status paused.\nValve iron: retry budget 45; latency 86 ms; status delayed.\nValve copper: retry budget 39; latency 23 ms; status ready.\nValve steel: retry budget 54; latency 63 ms; status ready.\nValve copper: retry budget 66; latency 98 ms; status active.\nValve bronze: retry budget 40; latency 41 ms; status delayed.\nValve silver: retry budget 92; latency 54 ms; status stable.\nValve bronze: retry budget 55; latency 84 ms; status ready.\nValve silver: retry budget 27; latency 39 ms; status ready.\nValve copper: retry budget 55; latency 50 ms; status delayed.\nValve iron: retry budget 45; latency 15 ms; status ready.\nValve steel: retry budget 48; latency 26 ms; status delayed.\nValve iron: retry budget 25; latency 53 ms; status stable.\nValve bronze: retry budget 27; latency 35 ms; status delayed.\nValve copper: retry budget 25; latency 97 ms; status delayed.\nValve iron: retry budget 30; latency 50 ms; status ready.\nValve copper: retry budget 94; latency 12 ms; status ready.\nValve steel: retry budget 74; latency 33 ms; status paused.\nValve silver: retry budget 34; latency 99 ms; status stable.\nValve bronze: retry budget 29; latency 81 ms; status ready.\nValve iron: retry budget 44; latency 89 ms; status paused.\nValve copper: retry budget 75; latency 13 ms; status delayed.\nValve bronze: retry budget 11; latency 80 ms; status stable.\nValve bronze: retry budget 36; latency 90 ms; status stable.\nValve copper: retry budget 26; latency 81 ms; status ready.\nValve iron: retry budget 44; latency 49 ms; status active.\nValve steel: retry budget 82; latency 99 ms; status paused.\nValve bronze: retry budget 48; latency 71 ms; status delayed.\nValve copper: retry budget 10; latency 30 ms; status paused.\nValve bronze: retry budget 37; latency 27 ms; status delayed.\nValve iron: retry budget 52; latency 70 ms; status ready.\nWrite a detailed engineering report that continues through twelve numbered sections. In each section, develop a separate finding, cite a record, explain a possible failure mode, and propose tests and remediation steps. Write a full paragraph for each item."
+    }
+  },
+  {
+    "id": "05",
+    "kind": "calibration",
+    "block": 1,
+    "level": 128,
+    "target_input_tokens": 128,
+    "synthetic_record_count": 4,
+    "output_token_cap": 128,
+    "request": {
+      "model": "qwen3.5:9b",
+      "stream": true,
+      "think": false,
+      "keep_alive": "5m",
+      "options": {
+        "num_ctx": 4096,
+        "num_predict": 128,
+        "temperature": 0,
+        "seed": 42
+      },
+      "prompt": "Rose control zone. Review these synthetic telemetry records.\nValve bronze: retry budget 93; latency 92 ms; status stable.\nValve silver: retry budget 35; latency 94 ms; status stable.\nValve iron: retry budget 41; latency 50 ms; status delayed.\nValve copper: retry budget 55; latency 25 ms; status delayed.\nWrite a detailed engineering report that continues through twelve numbered sections. In each section, develop a separate finding, cite a record, explain a possible failure mode, and propose tests and remediation steps. Write a full paragraph for each item."
+    }
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "experiment": "chapter03-model-comparison",
+  "models": [
+    {
+      "tag": "qwen3.5:9b",
+      "id_prefix": "56671c2ab938",
+      "quantization": "Q4_K_M"
+    },
+    {
+      "tag": "qwen3.5:9b-q8_0",
+      "id_prefix": "a8ee95bc3592",
+      "quantization": "Q8_0"
+    },
+    {
+      "tag": "deepseek-r1:8b-0528-qwen3-q4_K_M",
+      "id_prefix": "6995872bfe4c",
+      "quantization": "Q4_K_M"
+    }
+  ],
+  "warmup_prompt": "Explain why a service health check should distinguish readiness from liveness. Give concrete failure examples and explain how to test each check.",
+  "prompts": [
+    "Explain how a production API should apply timeouts, bounded retries, backoff, and idempotency when calling a downstream service. Give a concrete failure scenario, walk through the request lifecycle, and discuss trade-offs and testing in a detailed technical answer.",
+    "Describe how a database-backed job queue should handle leasing, worker crashes, duplicate delivery, and dead-letter handling. Give a concrete failure scenario, walk through the job lifecycle, and discuss trade-offs and testing in a detailed technical answer.",
+    "Design a cache for a service that reads frequently changing records, covering expiration, invalidation, stampede protection, and observability. Give a concrete failure scenario, walk through the read lifecycle, and discuss trade-offs and testing in a detailed technical answer."
+  ],
+  "request": {
+    "stream": true,
+    "think": false,
+    "keep_alive": "5m",
+    "options": {
+      "num_ctx": 4096,
+      "num_predict": 256,
+      "temperature": 0,
+      "seed": 42,
+      "top_k": 20,
+      "top_p": 0.95,
+      "repeat_penalty": 1.0,
+      "presence_penalty": 0
+    }
+  },
+  "request_timeout_seconds": 300,
+  "concurrent_requests": 1,
+  "resource_guards": {
+    "minimum_unloaded_free_vram_mib": 8192,
+    "minimum_loaded_free_vram_mib": 1536,
+    "minimum_available_ram_mib": 4096
+  },
+  "vram_stabilization": {
+    "interval_seconds": 0.5,
+    "timeout_seconds": 10,
+    "stable_samples": 3,
+    "tolerance_mib": 64,
+    "minimum_release_mib": 256
+  },
+  "allow_model_unload": true,
+  "endpoint": "http://127.0.0.1:11434/api/generate"
+}

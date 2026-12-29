@@ -1,0 +1,103 @@
+2026-12-28T11:55:44+09:00
+ollama version is 0.40.4
+NAME                                ID              SIZE      MODIFIED       
+deepseek-r1:8b-0528-qwen3-q4_K_M    6995872bfe4c    5.2 GB    51 seconds ago    
+qwen3.5:9b-q8_0                     a8ee95bc3592    10 GB     10 minutes ago    
+qwen3.5:9b                          56671c2ab938    6.6 GB    2 months ago      
+
+=== qwen3.5:9b ===
+  Model
+    architecture        qwen35    
+    parameters          9.0B      
+    context length      262144    
+    embedding length    4096      
+    quantization        Q4_K_M    
+    requires            0.30.0    
+
+  Capabilities
+    completion     
+    vision         
+    tools          
+    thinking       
+        levels     false, true    
+        default    true           
+
+  Projector
+    architecture        clip       
+    parameters          456.01M    
+    embedding length    1152       
+    dimensions          4096       
+
+  Parameters
+    presence_penalty    1.5     
+    temperature         1       
+    top_k               20      
+    top_p               0.95    
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+
+=== qwen3.5:9b-q8_0 ===
+  Model
+    architecture        qwen35    
+    parameters          9.0B      
+    context length      262144    
+    embedding length    4096      
+    quantization        Q8_0      
+    requires            0.30.0    
+
+  Capabilities
+    completion     
+    vision         
+    tools          
+    thinking       
+        levels     false, true    
+        default    true           
+
+  Projector
+    architecture        clip       
+    parameters          456.01M    
+    embedding length    1152       
+    dimensions          4096       
+
+  Parameters
+    presence_penalty    1.5     
+    temperature         1       
+    top_k               20      
+    top_p               0.95    
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+
+=== deepseek-r1:8b-0528-qwen3-q4_K_M ===
+  Model
+    architecture        qwen3     
+    parameters          8.2B      
+    context length      131072    
+    embedding length    4096      
+    quantization        Q4_K_M    
+
+  Capabilities
+    tools         
+    thinking      
+    completion    
+
+  Parameters
+    stop           "<｜begin▁of▁sentence｜>"    
+    stop           "<｜end▁of▁sentence｜>"      
+    stop           "<｜User｜>"                 
+    stop           "<｜Assistant｜>"            
+    temperature    0.6                          
+    top_p          0.95                         
+
+  License
+    MIT License                    
+    Copyright (c) 2023 DeepSeek    
+    ...                            
+

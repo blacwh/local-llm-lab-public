@@ -1,0 +1,7 @@
+Sanitized runtime excerpt. Service configuration, paths and logs omitted.
+=== Ollama Runtime Inspection ===
+Date: 2026-12-25T21:00:30+09:00
+
+=== Ollama Version ===
+ollama version is 0.40.4
+
